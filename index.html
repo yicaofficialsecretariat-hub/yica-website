@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>YICA | Youth Intellectual and Civic Association</title>
+<title>YICA | Young Intellectuals and Civic Advocates</title>
 
-<meta name="description" content="The official website of the Youth Intellectual and Civic Association (YICA), a youth-led multidisciplinary organization promoting intellectual development, civic education, research, advocacy, and community service.">
+<meta name="description" content="Official website of Young Intellectuals and Civic Advocates (YICA), a youth-led multidisciplinary organization advancing intellectual development, civic education, research, advocacy, and community service.">
 
 <style>
 :root {
@@ -17,7 +17,6 @@
   --cream: #f8f5ed;
   --white: #ffffff;
   --text: #292929;
-  --muted: #666666;
 }
 
 * {
@@ -37,55 +36,53 @@ body {
   line-height: 1.7;
 }
 
-a {
-  color: inherit;
-}
-
 /* HEADER */
 
 header {
   background: var(--white);
   border-bottom: 4px solid var(--gold);
-  padding: 18px 6%;
+  padding: 20px 6%;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 17px;
   max-width: 1200px;
   margin: auto;
 }
 
 .brand img {
-  width: 78px;
-  height: 78px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
 }
 
 .brand h1 {
   color: var(--maroon);
-  font-size: 27px;
+  font-size: 30px;
+  font-weight: 900;
   letter-spacing: 2px;
+  line-height: 1.3;
 }
 
 .brand p {
   color: var(--navy);
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .7px;
 }
 
 /* NAVIGATION */
 
 nav {
   background: var(--maroon);
-  padding: 13px 4%;
+  padding: 14px 4%;
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px 19px;
+  gap: 9px 19px;
 }
 
 nav a {
@@ -96,8 +93,7 @@ nav a {
   letter-spacing: .4px;
 }
 
-nav a:hover,
-nav a:focus {
+nav a:hover {
   color: #e6d19d;
 }
 
@@ -119,14 +115,15 @@ nav a:focus {
 
 .hero {
   background: var(--navy);
-  color: white;
+  color: var(--white);
   text-align: center;
-  padding: 55px 20px;
+  padding: 58px 20px;
 }
 
 .hero h2 {
   color: #e6d19d;
-  font-size: clamp(25px, 5vw, 43px);
+  font-size: clamp(26px, 5vw, 43px);
+  font-weight: 900;
   letter-spacing: 2px;
   line-height: 1.3;
   margin-bottom: 15px;
@@ -138,7 +135,7 @@ nav a:focus {
   font-size: 14px;
 }
 
-/* MAIN CONTENT */
+/* MAIN */
 
 main {
   width: 90%;
@@ -154,8 +151,9 @@ section {
 .section-title {
   color: var(--maroon);
   font-size: 25px;
+  font-weight: 900;
   margin-bottom: 20px;
-  padding-bottom: 9px;
+  padding-bottom: 10px;
   border-bottom: 2px solid var(--gold);
   letter-spacing: .5px;
 }
@@ -190,6 +188,7 @@ section {
 .statement h3 {
   color: var(--maroon);
   font-size: 21px;
+  font-weight: 900;
   margin-bottom: 13px;
 }
 
@@ -249,6 +248,7 @@ section {
   color: var(--navy);
   margin-bottom: 8px;
   font-size: 17px;
+  font-weight: 900;
 }
 
 .update-card p {
@@ -267,6 +267,7 @@ section {
 
 .join h2 {
   color: #e6d19d;
+  font-weight: 900;
   margin-bottom: 10px;
 }
 
@@ -285,10 +286,6 @@ section {
   padding: 11px 25px;
   font-weight: bold;
   font-size: 12px;
-}
-
-.join a:hover {
-  background: #e6d19d;
 }
 
 /* SEARCH */
@@ -326,27 +323,25 @@ footer {
 
 footer strong {
   color: #e6d19d;
+  font-weight: 900;
   letter-spacing: 1px;
 }
 
-footer p {
-  margin-top: 5px;
-}
-
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
 @media (max-width: 700px) {
+
   .brand h1 {
-    font-size: 21px;
+    font-size: 24px;
   }
 
   .brand img {
-    width: 62px;
-    height: 62px;
+    width: 65px;
+    height: 65px;
   }
 
   .brand p {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   nav {
@@ -375,6 +370,7 @@ footer p {
     font-size: 21px;
   }
 }
+
 </style>
 </head>
 
@@ -384,16 +380,18 @@ footer p {
 
 <header>
   <div class="brand">
+
     <img src="22221.png" alt="Official YICA Logo">
 
     <div>
       <h1>YICA</h1>
-      <p>YOUTH INTELLECTUAL AND CIVIC ASSOCIATION</p>
+      <p>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</p>
     </div>
+
   </div>
 </header>
 
-<!-- MAIN NAVIGATION -->
+<!-- NAVIGATION -->
 
 <nav>
   <a href="index.html">HOME</a>
@@ -409,7 +407,7 @@ footer p {
   <a href="contact.html">CONTACT US</a>
 </nav>
 
-<!-- OFFICIAL BANNER -->
+<!-- BANNER -->
 
 <div class="banner-container">
   <img
@@ -418,7 +416,7 @@ footer p {
     alt="Official YICA Organization Banner">
 </div>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <div class="hero">
   <h2>KNOWLEDGE. LEADERSHIP. ACTION.</h2>
@@ -435,11 +433,13 @@ footer p {
 <!-- INTRODUCTION -->
 
 <section id="welcome">
+
   <div class="intro">
+
     <h2 class="section-title">WELCOME TO YICA</h2>
 
     <p>
-      The Youth Intellectual and Civic Association (YICA) is a
+      The Young Intellectuals and Civic Advocates (YICA) is a
       youth-led multidisciplinary organization committed to
       intellectual growth, civic awareness, research, collaboration,
       and meaningful social participation. It provides an inclusive
@@ -447,17 +447,21 @@ footer p {
       disciplines can learn, exchange ideas, develop leadership,
       and contribute to society.
     </p>
+
   </div>
+
 </section>
 
 <!-- VISION AND MISSION -->
 
 <section id="vision-mission">
+
   <h2 class="section-title">OUR VISION AND MISSION</h2>
 
   <div class="statement-grid">
 
     <div class="statement">
+
       <h3>OUR VISION</h3>
 
       <p>
@@ -466,9 +470,11 @@ footer p {
         socially conscious, and civically engaged young individuals
         committed to contributing to a progressive and inclusive society.
       </p>
+
     </div>
 
     <div class="statement">
+
       <h3>OUR MISSION</h3>
 
       <p>
@@ -477,17 +483,21 @@ footer p {
         and community service by providing an inclusive platform
         for learning, collaboration, and active social participation.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- OBJECTIVES -->
 
 <section id="objectives">
+
   <h2 class="section-title">ORGANIZATIONAL OBJECTIVES</h2>
 
   <div class="objectives">
+
     <p>
       YICA aims to promote intellectual growth and civic awareness
       among young people from diverse academic disciplines; provide
@@ -498,15 +508,19 @@ footer p {
       community programs that address social concerns and promote
       public welfare.
     </p>
+
   </div>
+
 </section>
 
 <!-- CORE VALUES -->
 
 <section id="core-values">
+
   <h2 class="section-title">OUR CORE VALUES</h2>
 
   <div class="values-grid">
+
     <div class="value">Intellectual Excellence</div>
     <div class="value">Civic Responsibility</div>
     <div class="value">Inclusivity</div>
@@ -514,68 +528,83 @@ footer p {
     <div class="value">Social Responsibility</div>
     <div class="value">Collaboration</div>
     <div class="value">Service</div>
+
   </div>
+
 </section>
 
 <!-- LATEST UPDATES -->
 
 <section id="updates">
+
   <h2 class="section-title">LATEST UPDATES</h2>
 
   <div class="updates-grid">
 
     <div class="update-card">
+
       <h3>Announcements and News</h3>
 
       <p>
         Official announcements, organizational news, publications,
         and important updates will be posted here.
       </p>
+
     </div>
 
     <div class="update-card">
+
       <h3>Programs and Activities</h3>
 
       <p>
         Information about YICA's projects, educational activities,
         initiatives, and community engagements will be featured here.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- EXPLORE YICA -->
 
 <section id="explore">
+
   <h2 class="section-title">EXPLORE YICA</h2>
 
   <div class="updates-grid">
 
     <div class="update-card">
+
       <h3>Knowledge and Research</h3>
 
       <p>
         Discover educational resources, research materials,
         civic education content, and intellectual discussions.
       </p>
+
     </div>
 
     <div class="update-card">
+
       <h3>Advocacy and Civic Engagement</h3>
 
       <p>
         Learn about campaigns, social awareness initiatives,
         and opportunities for meaningful youth participation.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
-<!-- MEMBERSHIP INVITATION -->
+<!-- MEMBERSHIP -->
 
 <div class="join">
+
   <h2>BE PART OF YICA</h2>
 
   <p>
@@ -584,11 +613,13 @@ footer p {
   </p>
 
   <a href="membership.html">EXPLORE MEMBERSHIP</a>
+
 </div>
 
-<!-- HOMEPAGE SEARCH -->
+<!-- SEARCH -->
 
 <div class="search-area">
+
   <h2 class="section-title">SEARCH YICA</h2>
 
   <input
@@ -598,6 +629,7 @@ footer p {
     aria-label="Search homepage content">
 
   <p id="searchMessage" aria-live="polite"></p>
+
 </div>
 
 </main>
@@ -605,25 +637,30 @@ footer p {
 <!-- FOOTER -->
 
 <footer>
-  <strong>YOUTH INTELLECTUAL AND CIVIC ASSOCIATION</strong>
+
+  <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
 
   <p>Knowledge. Leadership. Action.</p>
 
   <p>© 2026 YICA. All Rights Reserved.</p>
+
 </footer>
 
-<!-- SEARCH FUNCTION -->
+<!-- SEARCH SCRIPT -->
 
 <script>
+
 const searchInput = document.getElementById("siteSearch");
 const searchMessage = document.getElementById("searchMessage");
 
 searchInput.addEventListener("input", function () {
+
   const query = this.value.toLowerCase().trim();
   const sections = document.querySelectorAll("main section");
   let matches = 0;
 
   sections.forEach(section => {
+
     const found = section.textContent.toLowerCase().includes(query);
 
     section.style.display = !query || found ? "" : "none";
@@ -631,12 +668,15 @@ searchInput.addEventListener("input", function () {
     if (query && found) {
       matches++;
     }
+
   });
 
   searchMessage.textContent = !query
     ? ""
     : matches + " section(s) found on this homepage.";
+
 });
+
 </script>
 
 </body>
