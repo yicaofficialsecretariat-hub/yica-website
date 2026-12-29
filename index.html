@@ -4,25 +4,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Young Intellectuals and Civic Advocates (YICA) is a youth-led multidisciplinary organization promoting intellectual development, civic education, research, advocacy, and community service.">
 <title>YICA | Young Intellectuals and Civic Advocates</title>
-
-<meta name="description" content="Official website of Young Intellectuals and Civic Advocates (YICA), a youth-led multidisciplinary organization advancing intellectual development, civic education, research, advocacy, and community service.">
 
 <style>
 :root {
-  --maroon: #76263a;
-  --navy: #203b59;
-  --gold: #b99a55;
-  --cream: #f8f5ed;
+  --maroon: #701f35;
+  --dark-maroon: #4b1425;
+  --navy: #172c4b;
+  --gold: #b99a58;
+  --cream: #fbf9f4;
   --white: #ffffff;
   --text: #292929;
+  --muted: #666666;
 }
 
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 html {
@@ -30,654 +30,653 @@ html {
 }
 
 body {
-  font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+  font-family: "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
   background: var(--cream);
   color: var(--text);
   line-height: 1.7;
 }
 
-/* HEADER */
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
 header {
   background: var(--white);
-  border-bottom: 4px solid var(--gold);
-  padding: 20px 6%;
+  border-bottom: 3px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 17px;
-  max-width: 1200px;
-  margin: auto;
+  gap: 12px;
 }
 
 .brand img {
-  width: 80px;
-  height: 80px;
+  width: 58px;
+  height: 58px;
   object-fit: contain;
 }
 
-.brand h1 {
+.brand-name {
   color: var(--maroon);
-  font-size: 30px;
+  font-size: 17px;
   font-weight: 900;
-  letter-spacing: 2px;
   line-height: 1.3;
 }
 
-.brand p {
+.brand-name small {
+  display: block;
   color: var(--navy);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: .7px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: bold;
 }
 
-/* NAVIGATION */
-
 nav {
-  background: var(--maroon);
-  padding: 14px 4%;
   display: flex;
-  justify-content: center;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 9px 19px;
+  align-items: center;
+  gap: 17px;
 }
 
 nav a {
-  color: var(--white);
-  text-decoration: none;
-  font-size: 11px;
+  color: var(--navy);
+  font-size: 12px;
   font-weight: bold;
-  letter-spacing: .4px;
+  transition: 0.2s;
 }
 
 nav a:hover {
-  color: #e6d19d;
+  color: var(--maroon);
 }
 
-/* BANNER */
-
-.banner-container {
-  width: 100%;
-  background: var(--navy);
+.hero {
+  max-width: 1250px;
+  margin: 30px auto;
+  padding: 0 25px;
 }
 
 .banner {
   width: 100%;
-  max-height: 390px;
-  object-fit: cover;
   display: block;
+  border-radius: 5px;
+  object-fit: cover;
 }
 
-/* HERO */
-
-.hero {
-  background: var(--navy);
+.hero-content {
+  background: var(--maroon);
   color: var(--white);
+  padding: 45px 30px;
   text-align: center;
-  padding: 58px 20px;
+  border-bottom: 5px solid var(--gold);
 }
 
-.hero h2 {
-  color: #e6d19d;
-  font-size: clamp(26px, 5vw, 43px);
+.hero-content .eyebrow {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #e5d4a8;
+  margin-bottom: 12px;
+}
+
+.hero-content h1 {
+  font-size: clamp(27px, 5vw, 48px);
   font-weight: 900;
-  letter-spacing: 2px;
-  line-height: 1.3;
+  line-height: 1.2;
   margin-bottom: 15px;
 }
 
-.hero p {
+.hero-content h2 {
+  color: #e7d4a5;
+  font-size: clamp(15px, 2.5vw, 22px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
   max-width: 780px;
   margin: auto;
   font-size: 14px;
 }
 
-/* MAIN */
-
-main {
-  width: 90%;
+.section {
   max-width: 1100px;
   margin: auto;
+  padding: 55px 25px;
 }
 
-section {
-  padding: 48px 0;
-  scroll-margin-top: 20px;
+.section-heading {
+  text-align: center;
+  margin-bottom: 30px;
 }
 
-.section-title {
+.section-heading .small-title {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
   color: var(--maroon);
-  font-size: 25px;
+  font-size: 27px;
   font-weight: 900;
-  margin-bottom: 20px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid var(--gold);
-  letter-spacing: .5px;
+  margin-top: 5px;
+}
+
+.section-heading .line {
+  width: 65px;
+  height: 3px;
+  background: var(--gold);
+  margin: 12px auto;
 }
 
 .intro {
   text-align: center;
   max-width: 850px;
   margin: auto;
+  font-size: 15px;
 }
 
-.intro p {
-  font-size: 14px;
-  text-align: justify;
-}
-
-/* VISION AND MISSION */
-
-.statement-grid {
+.cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 22px;
-  margin-top: 25px;
+  margin-top: 30px;
 }
 
-.statement {
+.card {
   background: var(--white);
   padding: 28px;
-  border-top: 5px solid var(--maroon);
-  box-shadow: 0 3px 12px rgba(0,0,0,.07);
+  border-top: 4px solid var(--maroon);
+  box-shadow: 0 3px 14px rgba(0,0,0,0.05);
 }
 
-.statement h3 {
+.card h3 {
   color: var(--maroon);
-  font-size: 21px;
+  font-size: 19px;
   font-weight: 900;
-  margin-bottom: 13px;
+  margin-bottom: 12px;
 }
 
-.statement p {
+.card p {
   font-size: 14px;
-  text-align: justify;
 }
-
-/* OBJECTIVES */
 
 .objectives {
-  background: var(--white);
-  border-left: 5px solid var(--gold);
-  padding: 26px;
-  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+  background: var(--navy);
+  color: var(--white);
+  padding: 45px 25px;
+}
+
+.objectives-inner {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.objectives h2 {
+  color: #e7d4a5;
+  font-size: 25px;
+  font-weight: 900;
+  margin-bottom: 18px;
 }
 
 .objectives p {
   font-size: 14px;
-  text-align: justify;
 }
-
-/* CORE VALUES */
 
 .values-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin-top: 22px;
+  gap: 15px;
+  margin-top: 25px;
 }
 
 .value {
   background: var(--white);
-  padding: 21px 12px;
+  padding: 20px 12px;
+  border-bottom: 3px solid var(--gold);
   text-align: center;
-  border-bottom: 4px solid var(--gold);
-  color: var(--navy);
+  font-size: 13px;
   font-weight: bold;
-  font-size: 13px;
-}
-
-/* UPDATES */
-
-.updates-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.update-card {
-  background: var(--white);
-  padding: 25px;
-  border-left: 4px solid var(--maroon);
-}
-
-.update-card h3 {
   color: var(--navy);
-  margin-bottom: 8px;
-  font-size: 17px;
-  font-weight: 900;
 }
 
-.update-card p {
+.announcements {
+  background: #f0ece4;
+  padding: 45px 25px;
+}
+
+.announcements-inner {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.announcement-card {
+  background: var(--white);
+  padding: 23px;
+  border-left: 4px solid var(--gold);
+  margin-top: 15px;
+}
+
+.announcement-card h3 {
+  color: var(--maroon);
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.announcement-card p {
+  color: var(--muted);
   font-size: 13px;
 }
 
-/* MEMBERSHIP */
-
-.join {
+.join-section {
   background: var(--maroon);
   color: var(--white);
   text-align: center;
-  padding: 42px 20px;
-  margin: 20px 0 45px;
+  padding: 55px 25px;
 }
 
-.join h2 {
-  color: #e6d19d;
+.join-section h2 {
+  font-size: 27px;
   font-weight: 900;
   margin-bottom: 10px;
 }
 
-.join p {
+.join-section p {
   font-size: 14px;
-  max-width: 650px;
-  margin: auto;
+  margin-bottom: 22px;
 }
 
-.join a {
+.join-button {
   display: inline-block;
-  margin-top: 20px;
   background: var(--gold);
-  color: #211b16;
-  text-decoration: none;
-  padding: 11px 25px;
-  font-weight: bold;
-  font-size: 12px;
-}
-
-/* SEARCH */
-
-.search-area {
-  text-align: center;
-  padding: 25px 0 45px;
-}
-
-.search-area input {
-  width: 100%;
-  max-width: 550px;
-  padding: 13px;
-  border: 1px solid #aaa;
+  color: var(--dark-maroon);
+  padding: 12px 25px;
+  font-size: 13px;
+  font-weight: 900;
   border-radius: 3px;
-  font-family: inherit;
-  font-size: 14px;
 }
 
-#searchMessage {
-  margin-top: 10px;
-  color: var(--navy);
-  font-size: 12px;
+.join-button:hover {
+  background: var(--white);
 }
-
-/* FOOTER */
 
 footer {
-  background: var(--navy);
+  background: var(--dark-maroon);
   color: var(--white);
+  padding: 35px 25px;
   text-align: center;
-  padding: 32px 15px;
-  font-size: 12px;
 }
 
-footer strong {
-  color: #e6d19d;
+footer h3 {
+  font-size: 19px;
   font-weight: 900;
-  letter-spacing: 1px;
+  margin-bottom: 5px;
 }
 
-/* MOBILE */
+footer .tagline {
+  color: #e7d4a5;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
 
-@media (max-width: 700px) {
+footer p {
+  font-size: 12px;
+  color: #e5e0e0;
+}
 
-  .brand h1 {
-    font-size: 24px;
-  }
+.footer-links {
+  margin: 15px 0;
+}
 
-  .brand img {
-    width: 65px;
-    height: 65px;
-  }
+.footer-links a {
+  font-size: 12px;
+  margin: 0 8px;
+  color: #e7d4a5;
+  font-weight: bold;
+}
 
-  .brand p {
-    font-size: 10px;
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto 0;
+  max-width: 500px;
+  gap: 8px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.search-box button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 0 18px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media (max-width: 850px) {
+  .header-container {
+    flex-direction: column;
+    text-align: center;
   }
 
   nav {
-    gap: 9px 13px;
-    padding: 13px 10px;
+    justify-content: center;
+    gap: 12px;
   }
 
   nav a {
-    font-size: 10px;
-  }
-
-  .statement-grid,
-  .updates-grid {
-    grid-template-columns: 1fr;
+    font-size: 11px;
   }
 
   .values-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
-  section {
-    padding: 35px 0;
-  }
-
-  .section-title {
-    font-size: 21px;
-  }
 }
 
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding: 35px 18px;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
 <header>
-  <div class="brand">
+  <div class="header-container">
 
-    <img src="22221.png" alt="Official YICA Logo">
+    <a href="index.html" class="brand">
+      <img src="22221.png" alt="Official YICA Logo">
+      <div class="brand-name">
+        YOUNG INTELLECTUALS<br>
+        AND CIVIC ADVOCATES
+        <small>YICA</small>
+      </div>
+    </a>
 
-    <div>
-      <h1>YICA</h1>
-      <p>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</p>
-    </div>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="team.html">MEET THE TEAM</a>
+      <a href="news.html">NEWS</a>
+      <a href="programs.html">PROGRAMS</a>
+      <a href="events.html">EVENTS</a>
+      <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+      <a href="advocacy.html">ADVOCACY</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="membership.html">JOIN YICA</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
 
   </div>
 </header>
 
-<!-- NAVIGATION -->
-
-<nav>
-  <a href="index.html">HOME</a>
-  <a href="about.html">ABOUT US</a>
-  <a href="team.html">MEET THE TEAM</a>
-  <a href="news.html">NEWS &amp; PUBLICATIONS</a>
-  <a href="programs.html">PROGRAMS</a>
-  <a href="events.html">EVENTS</a>
-  <a href="knowledge.html">KNOWLEDGE HUB</a>
-  <a href="advocacy.html">ADVOCACY</a>
-  <a href="gallery.html">GALLERY</a>
-  <a href="membership.html">MEMBERSHIP</a>
-  <a href="contact.html">CONTACT US</a>
-</nav>
-
-<!-- BANNER -->
-
-<div class="banner-container">
-  <img
-    class="banner"
-    src="20261219_232113_0000.png"
-    alt="Official YICA Organization Banner">
-</div>
-
-<!-- HERO -->
-
-<div class="hero">
-  <h2>KNOWLEDGE. LEADERSHIP. ACTION.</h2>
-
-  <p>
-    Empowering the youth through intellectual development,
-    civic education, research, meaningful discourse, advocacy,
-    and community service.
-  </p>
-</div>
-
 <main>
 
-<!-- INTRODUCTION -->
+  <section class="hero">
 
-<section id="welcome">
+    <img
+      class="banner"
+      src="20261219_232113_0000.png"
+      alt="Official YICA Organization Banner"
+    >
 
-  <div class="intro">
+    <div class="hero-content">
+      <div class="eyebrow">WELCOME TO</div>
 
-    <h2 class="section-title">WELCOME TO YICA</h2>
+      <h1>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h1>
 
-    <p>
-      The Young Intellectuals and Civic Advocates (YICA) is a
-      youth-led multidisciplinary organization committed to
-      intellectual growth, civic awareness, research, collaboration,
-      and meaningful social participation. It provides an inclusive
-      platform where young individuals from diverse academic
-      disciplines can learn, exchange ideas, develop leadership,
-      and contribute to society.
+      <h2>THINK. ENGAGE. ADVOCATE.</h2>
+
+      <p>
+        A youth-led multidisciplinary organization committed to
+        intellectual development, civic education, research,
+        meaningful discourse, advocacy, and community service.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="section">
+
+    <div class="section-heading">
+      <div class="small-title">Who We Are</div>
+      <h2>ABOUT YICA</h2>
+      <div class="line"></div>
+    </div>
+
+    <p class="intro">
+      The <strong>Young Intellectuals and Civic Advocates (YICA)</strong>
+      is a youth-led multidisciplinary organization that provides
+      an inclusive platform for young individuals to develop their
+      intellectual capacities, strengthen civic awareness, exchange
+      knowledge, participate in meaningful discussions, and contribute
+      to society through advocacy and community engagement.
     </p>
 
-  </div>
+  </section>
 
-</section>
+  <section class="section">
 
-<!-- VISION AND MISSION -->
+    <div class="section-heading">
+      <div class="small-title">Our Direction</div>
+      <h2>VISION AND MISSION</h2>
+      <div class="line"></div>
+    </div>
 
-<section id="vision-mission">
+    <div class="cards">
 
-  <h2 class="section-title">OUR VISION AND MISSION</h2>
+      <div class="card">
+        <h3>OUR VISION</h3>
+        <p>
+          To become a nationally recognized youth-led multidisciplinary
+          organization that cultivates intellectually empowered,
+          socially conscious, and civically engaged young individuals
+          committed to contributing to a progressive and inclusive society.
+        </p>
+      </div>
 
-  <div class="statement-grid">
-
-    <div class="statement">
-
-      <h3>OUR VISION</h3>
-
-      <p>
-        To become a nationally recognized youth-led multidisciplinary
-        organization that cultivates intellectually empowered,
-        socially conscious, and civically engaged young individuals
-        committed to contributing to a progressive and inclusive society.
-      </p>
+      <div class="card">
+        <h3>OUR MISSION</h3>
+        <p>
+          To empower the youth through intellectual development, civic
+          education, research, meaningful discourse, advocacy, and
+          community service by providing an inclusive platform for
+          learning, collaboration, and active social participation.
+        </p>
+      </div>
 
     </div>
 
-    <div class="statement">
+  </section>
 
-      <h3>OUR MISSION</h3>
+  <section class="objectives">
+
+    <div class="objectives-inner">
+      <h2>ORGANIZATIONAL OBJECTIVES</h2>
 
       <p>
-        To empower the youth through intellectual development,
-        civic education, research, meaningful discourse, advocacy,
-        and community service by providing an inclusive platform
-        for learning, collaboration, and active social participation.
+        YICA aims to promote intellectual growth and civic awareness
+        among young people from diverse academic disciplines; provide
+        opportunities for educational development, research, and
+        knowledge exchange; encourage responsible youth participation
+        in social and public affairs; establish partnerships with
+        academic institutions and organizations; and initiate meaningful
+        community programs that address social concerns and promote
+        public welfare.
       </p>
+    </div>
+
+  </section>
+
+  <section class="section">
+
+    <div class="section-heading">
+      <div class="small-title">What We Stand For</div>
+      <h2>OUR CORE VALUES</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="values-grid">
+      <div class="value">INTELLECTUAL EXCELLENCE</div>
+      <div class="value">CIVIC RESPONSIBILITY</div>
+      <div class="value">INCLUSIVITY</div>
+      <div class="value">INTEGRITY</div>
+      <div class="value">SOCIAL RESPONSIBILITY</div>
+      <div class="value">COLLABORATION</div>
+      <div class="value">SERVICE</div>
+    </div>
+
+  </section>
+
+  <section class="announcements">
+
+    <div class="announcements-inner">
+
+      <div class="section-heading">
+        <div class="small-title">Stay Connected</div>
+        <h2>ANNOUNCEMENTS AND UPDATES</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="announcement-card">
+        <h3>Welcome to the Official YICA Website</h3>
+        <p>
+          This website serves as the official online platform of
+          Young Intellectuals and Civic Advocates for organizational
+          announcements, publications, programs, activities, and updates.
+        </p>
+      </div>
+
+      <div class="announcement-card">
+        <h3>Explore YICA</h3>
+        <p>
+          Learn more about our organization, discover our initiatives,
+          access educational resources, and stay informed about our
+          activities and opportunities for youth participation.
+        </p>
+      </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+  <section class="section">
 
-<!-- OBJECTIVES -->
+    <div class="section-heading">
+      <div class="small-title">Explore and Learn</div>
+      <h2>EXPLORE THE YICA WEBSITE</h2>
+      <div class="line"></div>
+    </div>
 
-<section id="objectives">
+    <div class="cards">
 
-  <h2 class="section-title">ORGANIZATIONAL OBJECTIVES</h2>
+      <div class="card">
+        <h3>NEWS AND PUBLICATIONS</h3>
+        <p>Read organizational news, announcements, articles, editorials, and publications.</p>
+      </div>
 
-  <div class="objectives">
+      <div class="card">
+        <h3>PROGRAMS AND ACTIVITIES</h3>
+        <p>Discover YICA initiatives, projects, educational activities, and community programs.</p>
+      </div>
 
+      <div class="card">
+        <h3>YICA KNOWLEDGE HUB</h3>
+        <p>Explore educational resources, research materials, and civic education content.</p>
+      </div>
+
+      <div class="card">
+        <h3>ADVOCACY CORNER</h3>
+        <p>Learn about campaigns, social concerns, civic engagement, and advocacy initiatives.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="join-section">
+    <h2>BE PART OF YICA</h2>
     <p>
-      YICA aims to promote intellectual growth and civic awareness
-      among young people from diverse academic disciplines; provide
-      opportunities for educational development, research, and
-      knowledge exchange; encourage responsible youth participation
-      in social and public affairs; establish partnerships with
-      academic institutions and organizations; and initiate meaningful
-      community programs that address social concerns and promote
-      public welfare.
+      Join a community that values knowledge, civic participation,
+      collaboration, and meaningful social contribution.
     </p>
-
-  </div>
-
-</section>
-
-<!-- CORE VALUES -->
-
-<section id="core-values">
-
-  <h2 class="section-title">OUR CORE VALUES</h2>
-
-  <div class="values-grid">
-
-    <div class="value">Intellectual Excellence</div>
-    <div class="value">Civic Responsibility</div>
-    <div class="value">Inclusivity</div>
-    <div class="value">Integrity</div>
-    <div class="value">Social Responsibility</div>
-    <div class="value">Collaboration</div>
-    <div class="value">Service</div>
-
-  </div>
-
-</section>
-
-<!-- LATEST UPDATES -->
-
-<section id="updates">
-
-  <h2 class="section-title">LATEST UPDATES</h2>
-
-  <div class="updates-grid">
-
-    <div class="update-card">
-
-      <h3>Announcements and News</h3>
-
-      <p>
-        Official announcements, organizational news, publications,
-        and important updates will be posted here.
-      </p>
-
-    </div>
-
-    <div class="update-card">
-
-      <h3>Programs and Activities</h3>
-
-      <p>
-        Information about YICA's projects, educational activities,
-        initiatives, and community engagements will be featured here.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- EXPLORE YICA -->
-
-<section id="explore">
-
-  <h2 class="section-title">EXPLORE YICA</h2>
-
-  <div class="updates-grid">
-
-    <div class="update-card">
-
-      <h3>Knowledge and Research</h3>
-
-      <p>
-        Discover educational resources, research materials,
-        civic education content, and intellectual discussions.
-      </p>
-
-    </div>
-
-    <div class="update-card">
-
-      <h3>Advocacy and Civic Engagement</h3>
-
-      <p>
-        Learn about campaigns, social awareness initiatives,
-        and opportunities for meaningful youth participation.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- MEMBERSHIP -->
-
-<div class="join">
-
-  <h2>BE PART OF YICA</h2>
-
-  <p>
-    Join a community that values knowledge, responsible leadership,
-    collaboration, and meaningful civic participation.
-  </p>
-
-  <a href="membership.html">EXPLORE MEMBERSHIP</a>
-
-</div>
-
-<!-- SEARCH -->
-
-<div class="search-area">
-
-  <h2 class="section-title">SEARCH YICA</h2>
-
-  <input
-    type="search"
-    id="siteSearch"
-    placeholder="Search content on this homepage..."
-    aria-label="Search homepage content">
-
-  <p id="searchMessage" aria-live="polite"></p>
-
-</div>
+    <a href="membership.html" class="join-button">EXPLORE MEMBERSHIP</a>
+  </section>
 
 </main>
 
-<!-- FOOTER -->
-
 <footer>
 
-  <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+  <h3>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h3>
 
-  <p>Knowledge. Leadership. Action.</p>
+  <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
 
-  <p>© 2026 YICA. All Rights Reserved.</p>
+  <div class="footer-links">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="team.html">OUR TEAM</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <p>
+    An inclusive platform for intellectual growth, civic engagement,
+    research, advocacy, and community service.
+  </p>
+
+  <p style="margin-top:15px;">
+    © 2026 Young Intellectuals and Civic Advocates (YICA).
+    All Rights Reserved.
+  </p>
 
 </footer>
-
-<!-- SEARCH SCRIPT -->
-
-<script>
-
-const searchInput = document.getElementById("siteSearch");
-const searchMessage = document.getElementById("searchMessage");
-
-searchInput.addEventListener("input", function () {
-
-  const query = this.value.toLowerCase().trim();
-  const sections = document.querySelectorAll("main section");
-  let matches = 0;
-
-  sections.forEach(section => {
-
-    const found = section.textContent.toLowerCase().includes(query);
-
-    section.style.display = !query || found ? "" : "none";
-
-    if (query && found) {
-      matches++;
-    }
-
-  });
-
-  searchMessage.textContent = !query
-    ? ""
-    : matches + " section(s) found on this homepage.";
-
-});
-
-</script>
 
 </body>
 </html>
