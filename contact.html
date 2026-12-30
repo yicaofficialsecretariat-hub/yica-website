@@ -1,1 +1,762 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Contact Young Intellectuals and Civic Advocates (YICA) for general inquiries, membership applications, and institutional partnerships.">
+
+<title>Contact Us | YICA</title>
+
+<style>
+:root {
+    --maroon: #701f35;
+    --navy: #172b4d;
+    --gold: #b99a55;
+    --cream: #faf8f3;
+    --white: #ffffff;
+    --text: #30343b;
+    --muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Century Gothic", Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--cream);
+    background-image: url("Background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(255,255,255,0.96);
+    border-bottom: 4px solid var(--gold);
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    max-height: 260px;
+    object-fit: cover;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px;
+    text-align: left;
+}
+
+.brand img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.brand h1 {
+    color: var(--maroon);
+    font-size: 25px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.brand p {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 4px 0 0;
+}
+
+nav {
+    background: var(--maroon);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 13px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 4px;
+}
+
+.search-area {
+    background: var(--navy);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.search-area input {
+    width: min(520px, 70%);
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.search-area button {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.container {
+    width: 92%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    text-align: center;
+    background: rgba(255,255,255,0.96);
+    padding: 35px 20px;
+    border-top: 5px solid var(--maroon);
+    border-bottom: 2px solid var(--gold);
+    margin-bottom: 30px;
+}
+
+.page-heading h2 {
+    color: var(--maroon);
+    font-size: 34px;
+    margin: 0 0 10px;
+}
+
+.page-heading p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.section {
+    background: rgba(255,255,255,0.97);
+    padding: 28px;
+    margin-bottom: 30px;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.section-title {
+    color: var(--maroon);
+    font-size: 24px;
+    border-bottom: 3px solid var(--gold);
+    padding-bottom: 10px;
+    margin: 0 0 20px;
+}
+
+.section-description {
+    color: var(--muted);
+    margin: -8px 0 22px;
+    font-size: 14px;
+}
+
+/* OFFICIAL CONTACT LINKS */
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.social-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: var(--cream);
+    border: 1px solid #e5e1d8;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.25s;
+}
+
+.social-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.social-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: white;
+}
+
+.facebook-bg {
+    background: #1877F2;
+}
+
+.instagram-bg {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.email-bg {
+    background: var(--maroon);
+}
+
+.social-card h3 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 16px;
+}
+
+.social-card p {
+    margin: 3px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+/* CONTACT PERSON CARDS */
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.person-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 17px;
+    border: 1px solid #e6e1d8;
+    border-left: 5px solid var(--maroon);
+    background: #fff;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.person-card:hover {
+    border-left-color: var(--gold);
+    box-shadow: 0 4px 13px rgba(0,0,0,0.07);
+}
+
+.person-card img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 7px;
+    border: 2px solid var(--gold);
+    flex-shrink: 0;
+}
+
+.person-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.person-info h3 {
+    margin: 0 0 4px;
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.person-info .position {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 12px;
+}
+
+.facebook-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #1877F2;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.facebook-link:hover {
+    text-decoration: underline;
+}
+
+.facebook-link svg {
+    width: 20px;
+    height: 20px;
+    fill: #1877F2;
+    flex-shrink: 0;
+}
+
+.contact-note {
+    background: #f5f1e8;
+    border-left: 4px solid var(--gold);
+    padding: 15px 18px;
+    margin-top: 20px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 45px;
+}
+
+footer strong {
+    color: #e1c47e;
+    letter-spacing: 2px;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 7px 0;
+}
+
+@media (max-width: 800px) {
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .brand {
+        gap: 10px;
+        padding: 15px 10px;
+    }
+
+    .brand img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .brand h1 {
+        font-size: 18px;
+    }
+
+    .brand p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .page-heading h2 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 19px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .person-card {
+        gap: 13px;
+        padding: 12px;
+    }
+
+    .person-card img {
+        width: 95px;
+        height: 110px;
+    }
+
+    .person-info h3 {
+        font-size: 16px;
+    }
+
+    .person-info .position {
+        font-size: 11px;
+    }
+
+    .facebook-link {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 370px) {
+    .person-card {
+        align-items: flex-start;
+    }
+
+    .person-card img {
+        width: 82px;
+        height: 95px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <img src="20261219_232113_0000.png"
+         alt="YICA Official Banner"
+         class="banner">
+
+    <div class="brand">
+        <img src="22221.png" alt="YICA Logo">
+
+        <div>
+            <h1>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h1>
+            <p>THINK. ENGAGE. ADVOCATE.</p>
+        </div>
+    </div>
+
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="team.html">MEET THE TEAM</a>
+    <a href="news.html">NEWS</a>
+    <a href="programs.html">PROGRAMS</a>
+    <a href="events.html">EVENTS</a>
+    <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+    <a href="advocacy.html">ADVOCACY</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="membership.html">JOIN YICA</a>
+    <a href="contact.html" class="active">CONTACT</a>
+</nav>
+
+<div class="search-area">
+    <input type="text" id="siteSearch"
+           placeholder="Search this page...">
+    <button onclick="searchPage()">SEARCH</button>
+</div>
+
+<main class="container">
+
+    <div class="page-heading">
+        <h2>CONTACT US</h2>
+        <p>
+            Have a question, an application inquiry, or a partnership proposal?
+            Get in touch with Young Intellectuals and Civic Advocates (YICA)
+            through our official communication channels and designated contact persons.
+        </p>
+    </div>
+
+    <!-- OFFICIAL CONTACT DETAILS -->
+
+    <section class="section">
+
+        <h2 class="section-title">Official YICA Contact Channels</h2>
+
+        <p class="section-description">
+            Connect with YICA through our official social media accounts and email address.
+        </p>
+
+        <div class="social-grid">
+
+            <a class="social-card"
+               href="https://www.facebook.com/yica.official.secretariat"
+               target="_blank" rel="noopener noreferrer">
+
+                <div class="social-icon facebook-bg">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V21h3.2z"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h3>Facebook</h3>
+                    <p>Young Intellectuals and Civic Advocates - YICA</p>
+                </div>
+
+            </a>
+
+            <a class="social-card"
+               href="https://www.instagram.com/yica.ph/"
+               target="_blank" rel="noopener noreferrer">
+
+                <div class="social-icon instagram-bg">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h3>Instagram</h3>
+                    <p>@yica.ph</p>
+                </div>
+
+            </a>
+
+            <a class="social-card"
+               href="mailto:yicaofficial.secretariat@gmail.com">
+
+                <div class="social-icon email-bg">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 8L3 7v10h18V7l-9 6zm0-2.3L20 7H4l8 3.7z"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h3>Official Email</h3>
+                    <p>yicaofficial.secretariat@gmail.com</p>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- MEMBERSHIP INQUIRIES -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Membership and Application Inquiries
+        </h2>
+
+        <p class="section-description">
+            For questions and concerns regarding membership applications,
+            available organizational positions, application requirements,
+            and recruitment, you may contact the following representatives.
+        </p>
+
+        <div class="contact-list">
+
+            <div class="person-card">
+
+                <img src="officers/comm-membership-and-recruitment-aldrin.png"
+                     alt="Aldrin Tabios">
+
+                <div class="person-info">
+                    <h3>Aldrin Tabios</h3>
+                    <p class="position">
+                        Committee on Membership and Recruitment
+                    </p>
+
+                    <a class="facebook-link"
+                       href="https://www.facebook.com/aldrintabios2005"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V21h3.2z"/>
+                        </svg>
+
+                        Facebook Profile
+
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="person-card">
+
+                <img src="officers/comm-membership-and-recruitment-gian.png"
+                     alt="Gian Von Sorra">
+
+                <div class="person-info">
+                    <h3>Gian Von Sorra</h3>
+                    <p class="position">
+                        Committee on Membership and Recruitment
+                    </p>
+
+                    <a class="facebook-link"
+                       href="https://www.facebook.com/gianvon.sorra"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V21h3.2z"/>
+                        </svg>
+
+                        Facebook Profile
+
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="person-card">
+
+                <img src="officers/comm-membership-and-recruitment-val.png"
+                     alt="Val Christian Tianela">
+
+                <div class="person-info">
+                    <h3>Val Christian Tianela</h3>
+                    <p class="position">
+                        Committee on Membership and Recruitment
+                    </p>
+
+                    <a class="facebook-link"
+                       href="https://www.facebook.com/val.tianela"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V21h3.2z"/>
+                        </svg>
+
+                        Facebook Profile
+
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="contact-note">
+            <strong>Reminder:</strong>
+            For a more efficient application process, kindly provide
+            complete and accurate information when communicating with
+            the YICA Membership and Recruitment representatives.
+        </div>
+
+    </section>
+
+    <!-- PARTNERSHIP INQUIRIES -->
+
+    <section class="section">
+
+        <h2 class="section-title">Institutional Partnerships and Collaborations</h2>
+
+        <p class="section-description">
+            For universities, academic institutions, youth organizations,
+            civic groups, and other institutions interested in partnerships,
+            collaborative initiatives, and institutional engagements,
+            you may contact our designated representative.
+        </p>
+
+        <div class="contact-list">
+
+            <div class="person-card">
+
+                <img src="officers/vp-external-relations.png"
+                     alt="Genbert Arsenal Jr.">
+
+                <div class="person-info">
+                    <h3>Genbert Arsenal Jr.</h3>
+                    <p class="position">
+                        Vice President for External Relations
+                    </p>
+
+                    <a class="facebook-link"
+                       href="https://www.facebook.com/genbertarsenaljr"
+                       target="_blank" rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V21h3.2z"/>
+                        </svg>
+
+                        Facebook Profile
+
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="contact-note">
+            <strong>Partnership Inquiries:</strong>
+            Organizations and institutions are encouraged to reach out
+            through the designated contact person or the official YICA email.
+            Please include a brief description of your proposed collaboration.
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+
+    <p>THINK. ENGAGE. ADVOCATE.</p>
+
+    <p>
+        For inquiries, partnerships, and other concerns,
+        connect with YICA through our official communication channels.
+    </p>
+
+    <p>© 2026 Young Intellectuals and Civic Advocates (YICA). All Rights Reserved.</p>
+
+</footer>
+
+<script>
+function searchPage() {
+
+    const query = document.getElementById("siteSearch")
+        .value.trim().toLowerCase();
+
+    const sections = document.querySelectorAll(
+        ".section, .page-heading"
+    );
+
+    if (!query) {
+        sections.forEach(section => {
+            section.style.display = "";
+        });
+        return;
+    }
+
+    sections.forEach(section => {
+
+        const content = section.innerText.toLowerCase();
+
+        section.style.display =
+            content.includes(query) ? "" : "none";
+
+    });
+
+}
+
+document.getElementById("siteSearch")
+    .addEventListener("keypress", function(event) {
+
+        if (event.key === "Enter") {
+            searchPage();
+        }
+
+    });
+</script>
+
+</body>
+</html>
+
