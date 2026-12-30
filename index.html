@@ -212,6 +212,122 @@ nav a:hover {
   line-height: 1.85;
 }
 
+/* FEATURED ARTICLE */
+
+.featured-article-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 25px 55px;
+}
+
+.featured-article-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.featured-article-heading .small-title {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.featured-article-heading h2 {
+  color: var(--maroon);
+  font-size: clamp(26px, 3vw, 32px);
+  font-weight: 900;
+  margin-top: 7px;
+  line-height: 1.4;
+}
+
+.featured-article-heading .line {
+  width: 70px;
+  height: 3px;
+  background: var(--gold);
+  margin: 15px auto;
+}
+
+.featured-article-card {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: stretch;
+  background: rgba(255,255,255,.97);
+  border-top: 5px solid var(--maroon);
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 4px 18px rgba(0,0,0,.07);
+  overflow: hidden;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.featured-article-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.12);
+}
+
+.featured-article-image {
+  width: 100%;
+  height: 100%;
+  min-height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.featured-article-content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.featured-label {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.featured-article-content h3 {
+  color: var(--maroon);
+  font-size: clamp(22px, 2.5vw, 29px);
+  font-weight: 900;
+  line-height: 1.4;
+  margin-bottom: 13px;
+}
+
+.featured-article-meta {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.featured-article-credit {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.featured-read-more {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--maroon);
+  color: var(--white);
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .5px;
+  border-bottom: 3px solid var(--gold);
+  transition: .2s;
+}
+
+.featured-read-more:hover {
+  background: var(--navy);
+}
+
 /* GENERAL SECTIONS */
 
 .section {
@@ -466,6 +582,10 @@ footer p {
   .card {
     padding: 26px;
   }
+
+  .featured-article-content {
+    padding: 25px;
+  }
 }
 
 /* MOBILE RESPONSIVENESS */
@@ -553,6 +673,44 @@ footer p {
   .hero-content p {
     font-size: 16px;
     line-height: 1.8;
+  }
+
+  .featured-article-section {
+    padding: 20px 14px 40px;
+  }
+
+  .featured-article-heading .small-title {
+    font-size: 13px;
+  }
+
+  .featured-article-heading h2 {
+    font-size: 26px;
+  }
+
+  .featured-article-card {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-article-image {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .featured-article-content {
+    padding: 23px 21px;
+  }
+
+  .featured-article-content h3 {
+    font-size: 23px;
+  }
+
+  .featured-article-meta {
+    font-size: 13px;
+  }
+
+  .featured-article-credit {
+    font-size: 12px;
   }
 
   .section {
@@ -769,6 +927,55 @@ footer p {
         meaningful discourse, advocacy, and community service.
       </p>
     </div>
+
+  </section>
+
+  <!-- NEW: FEATURED ARTICLE -->
+
+  <section class="featured-article-section">
+
+    <div class="featured-article-heading">
+      <div class="small-title">YICA PUBLICATIONS</div>
+      <h2>FEATURED ARTICLE</h2>
+      <div class="line"></div>
+    </div>
+
+    <a
+      href="articles/rizal-day-2026.html"
+      class="featured-article-card"
+      aria-label="Read the full article: Buhay ang Diwa ni Rizal"
+    >
+
+      <img
+        class="featured-article-image"
+        src="articles/rizal-day-illustration.png"
+        alt="YICA commemorative illustration for Rizal Day 2026"
+      >
+
+      <div class="featured-article-content">
+
+        <div class="featured-label">FEATURED PUBLICATION</div>
+
+        <h3>Buhay ang Diwa ni Rizal</h3>
+
+        <div class="featured-article-meta">
+          By Mar Eiler Barquin<br>
+          VP for Academic Research and Publications<br>
+          December 30, 2026
+        </div>
+
+        <div class="featured-article-credit">
+          Illustration and Layout Artist: John Andrei Soriano<br>
+          Committee on Graphics and Multimedia
+        </div>
+
+        <span class="featured-read-more">
+          READ FULL ARTICLE →
+        </span>
+
+      </div>
+
+    </a>
 
   </section>
 
