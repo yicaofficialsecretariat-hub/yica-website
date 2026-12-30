@@ -38,7 +38,8 @@ body {
   background-attachment: fixed;
   background-repeat: no-repeat;
   color: var(--text);
-  line-height: 1.7;
+  font-size: 17px;
+  line-height: 1.8;
 }
 
 a {
@@ -59,38 +60,38 @@ header {
 .header-container {
   max-width: 1250px;
   margin: auto;
-  padding: 15px 25px;
+  padding: 18px 25px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
 }
 
 .brand {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .brand img {
-  width: 58px;
-  height: 58px;
+  width: 62px;
+  height: 62px;
   object-fit: contain;
 }
 
 .brand-name {
   color: var(--maroon);
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 900;
-  line-height: 1.3;
+  line-height: 1.35;
   letter-spacing: .3px;
 }
 
 .brand-name small {
   display: block;
   color: var(--navy);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 2px;
   font-weight: 900;
 }
@@ -100,12 +101,12 @@ nav {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
 }
 
 nav a {
   color: var(--navy);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 900;
   transition: .2s;
 }
@@ -120,18 +121,18 @@ nav a:hover {
   display: flex;
   justify-content: center;
   width: 100%;
-  max-width: 500px;
+  max-width: 520px;
   gap: 8px;
 }
 
 .search-box input {
   width: 100%;
   min-width: 0;
-  padding: 11px 13px;
+  padding: 13px 15px;
   border: 1px solid #c9c4ba;
   border-radius: 3px;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 15px;
   background: #fff;
 }
 
@@ -140,8 +141,9 @@ nav a:hover {
   color: white;
   border: none;
   border-radius: 3px;
-  padding: 0 20px;
+  padding: 0 22px;
   font-family: inherit;
+  font-size: 14px;
   font-weight: 900;
   cursor: pointer;
 }
@@ -153,7 +155,7 @@ nav a:hover {
 #search-message {
   text-align: center;
   color: var(--maroon);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: bold;
 }
 
@@ -161,7 +163,7 @@ nav a:hover {
 
 .hero {
   max-width: 1250px;
-  margin: 30px auto;
+  margin: 35px auto;
   padding: 0 25px;
 }
 
@@ -175,38 +177,39 @@ nav a:hover {
 .hero-content {
   background: var(--maroon);
   color: var(--white);
-  padding: 45px 30px;
+  padding: 52px 35px;
   text-align: center;
   border-bottom: 5px solid var(--gold);
 }
 
 .hero-content .eyebrow {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 900;
   letter-spacing: 3px;
   color: #e5d4a8;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .hero-content h1 {
-  font-size: clamp(27px, 5vw, 48px);
+  font-size: clamp(30px, 4vw, 49px);
   font-weight: 900;
-  line-height: 1.2;
-  margin-bottom: 15px;
+  line-height: 1.25;
+  margin-bottom: 17px;
 }
 
 .hero-content h2 {
   color: #e7d4a5;
-  font-size: clamp(15px, 2.5vw, 22px);
+  font-size: clamp(18px, 2.2vw, 24px);
   font-weight: 900;
   letter-spacing: 2px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .hero-content p {
-  max-width: 780px;
+  max-width: 850px;
   margin: auto;
-  font-size: 14px;
+  font-size: 17px;
+  line-height: 1.85;
 }
 
 /* GENERAL SECTIONS */
@@ -214,17 +217,17 @@ nav a:hover {
 .section {
   max-width: 1100px;
   margin: auto;
-  padding: 55px 25px;
+  padding: 65px 25px;
 }
 
 .section-heading {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
 }
 
 .section-heading .small-title {
   color: var(--gold);
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 3px;
   font-weight: 900;
   text-transform: uppercase;
@@ -232,23 +235,25 @@ nav a:hover {
 
 .section-heading h2 {
   color: var(--maroon);
-  font-size: 27px;
+  font-size: clamp(26px, 3vw, 32px);
   font-weight: 900;
-  margin-top: 5px;
+  margin-top: 7px;
+  line-height: 1.4;
 }
 
 .section-heading .line {
-  width: 65px;
+  width: 70px;
   height: 3px;
   background: var(--gold);
-  margin: 12px auto;
+  margin: 15px auto;
 }
 
 .intro {
   text-align: center;
-  max-width: 850px;
+  max-width: 900px;
   margin: auto;
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 /* CARDS */
@@ -256,26 +261,28 @@ nav a:hover {
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-  margin-top: 30px;
+  gap: 24px;
+  margin-top: 32px;
 }
 
 .card {
-  background: rgba(255,255,255,.94);
-  padding: 28px;
+  background: rgba(255,255,255,.96);
+  padding: 32px;
   border-top: 4px solid var(--maroon);
   box-shadow: 0 3px 14px rgba(0,0,0,.05);
 }
 
 .card h3 {
   color: var(--maroon);
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 900;
-  margin-bottom: 12px;
+  margin-bottom: 15px;
+  line-height: 1.5;
 }
 
 .card p {
-  font-size: 14px;
+  font-size: 16.5px;
+  line-height: 1.85;
 }
 
 /* OBJECTIVES */
@@ -283,7 +290,7 @@ nav a:hover {
 .objectives {
   background: var(--navy);
   color: var(--white);
-  padding: 45px 25px;
+  padding: 55px 30px;
 }
 
 .objectives-inner {
@@ -294,13 +301,15 @@ nav a:hover {
 
 .objectives h2 {
   color: #e7d4a5;
-  font-size: 25px;
+  font-size: 29px;
   font-weight: 900;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
+  line-height: 1.4;
 }
 
 .objectives p {
-  font-size: 14px;
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 /* CORE VALUES */
@@ -308,16 +317,17 @@ nav a:hover {
 .values-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-  margin-top: 25px;
+  gap: 17px;
+  margin-top: 30px;
 }
 
 .value {
-  background: rgba(255,255,255,.94);
-  padding: 20px 12px;
+  background: rgba(255,255,255,.96);
+  padding: 24px 15px;
   border-bottom: 3px solid var(--gold);
   text-align: center;
-  font-size: 13px;
+  font-size: 15px;
+  line-height: 1.6;
   font-weight: 900;
   color: var(--navy);
 }
@@ -325,8 +335,8 @@ nav a:hover {
 /* ANNOUNCEMENTS */
 
 .announcements {
-  background: rgba(240,236,228,.94);
-  padding: 45px 25px;
+  background: rgba(240,236,228,.96);
+  padding: 55px 25px;
 }
 
 .announcements-inner {
@@ -336,20 +346,23 @@ nav a:hover {
 
 .announcement-card {
   background: var(--white);
-  padding: 23px;
+  padding: 27px;
   border-left: 4px solid var(--gold);
-  margin-top: 15px;
+  margin-top: 18px;
 }
 
 .announcement-card h3 {
   color: var(--maroon);
   font-weight: 900;
-  font-size: 16px;
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 7px;
 }
 
 .announcement-card p {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
+  line-height: 1.85;
 }
 
 /* MEMBERSHIP INVITATION */
@@ -358,26 +371,29 @@ nav a:hover {
   background: var(--maroon);
   color: var(--white);
   text-align: center;
-  padding: 55px 25px;
+  padding: 65px 25px;
 }
 
 .join-section h2 {
-  font-size: 27px;
+  font-size: 31px;
   font-weight: 900;
-  margin-bottom: 10px;
+  margin-bottom: 14px;
+  line-height: 1.4;
 }
 
 .join-section p {
-  font-size: 14px;
-  margin-bottom: 22px;
+  font-size: 17px;
+  line-height: 1.85;
+  max-width: 850px;
+  margin: 0 auto 25px;
 }
 
 .join-button {
   display: inline-block;
   background: var(--gold);
   color: var(--dark-maroon);
-  padding: 12px 25px;
-  font-size: 13px;
+  padding: 14px 28px;
+  font-size: 15px;
   font-weight: 900;
   border-radius: 3px;
 }
@@ -391,98 +407,297 @@ nav a:hover {
 footer {
   background: var(--dark-maroon);
   color: var(--white);
-  padding: 35px 25px;
+  padding: 42px 25px;
   text-align: center;
 }
 
 footer h3 {
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 900;
-  margin-bottom: 5px;
+  margin-bottom: 8px;
+  line-height: 1.5;
 }
 
 footer .tagline {
   color: #e7d4a5;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 900;
   letter-spacing: 2px;
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
 footer p {
-  font-size: 12px;
+  font-size: 14px;
+  line-height: 1.8;
   color: #e5e0e0;
 }
 
 .footer-links {
-  margin: 15px 0;
+  margin: 18px 0;
+  line-height: 2;
 }
 
 .footer-links a {
-  font-size: 12px;
-  margin: 0 8px;
+  font-size: 14px;
+  margin: 0 9px;
   color: #e7d4a5;
   font-weight: 900;
 }
 
-/* RESPONSIVE DESIGN */
+/* TABLET RESPONSIVENESS */
 
 @media (max-width: 850px) {
   .header-container {
-    padding: 14px 15px;
+    padding: 16px 18px;
   }
 
   nav {
-    gap: 11px;
+    gap: 13px;
   }
 
   nav a {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .values-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .card {
+    padding: 26px;
+  }
 }
+
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 600px) {
   body {
     background-attachment: scroll;
     background-position: center top;
     background-size: auto 100vh;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .header-container {
+    padding: 14px 12px;
+    gap: 14px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .brand-name small {
+    font-size: 11px;
+  }
+
+  .brand img {
+    width: 52px;
+    height: 52px;
+  }
+
+  nav {
+    gap: 10px 13px;
+    padding: 0 5px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .search-box {
+    max-width: 100%;
+  }
+
+  .search-box input {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .search-box button {
+    padding: 0 15px;
+    font-size: 13px;
+  }
+
+  #search-message {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 0 14px;
+    margin: 24px auto;
+  }
+
+  .hero-content {
+    padding: 36px 18px;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 29px;
+  }
+
+  .hero-content h2 {
+    font-size: 18px;
+    letter-spacing: 1.5px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .section {
+    padding: 48px 19px;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-heading .small-title {
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .intro {
+    font-size: 16px;
+    line-height: 1.85;
   }
 
   .cards {
     grid-template-columns: 1fr;
+    gap: 19px;
   }
 
-  .hero-content {
-    padding: 35px 18px;
+  .card {
+    padding: 25px 22px;
   }
 
-  .hero {
-    padding: 0 15px;
+  .card h3 {
+    font-size: 20px;
   }
 
-  .section {
-    padding: 40px 20px;
+  .card p {
+    font-size: 16px;
+    line-height: 1.85;
   }
 
-  .brand-name {
-    font-size: 15px;
+  .objectives {
+    padding: 45px 21px;
   }
 
-  .brand img {
-    width: 50px;
-    height: 50px;
+  .objectives h2 {
+    font-size: 25px;
+  }
+
+  .objectives p {
+    font-size: 16px;
+    line-height: 1.85;
   }
 
   .values-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
 
-  .search-box button {
-    padding: 0 14px;
+  .value {
+    padding: 20px 10px;
+    font-size: 13px;
+  }
+
+  .announcements {
+    padding: 45px 18px;
+  }
+
+  .announcement-card {
+    padding: 22px 19px;
+  }
+
+  .announcement-card h3 {
+    font-size: 18px;
+  }
+
+  .announcement-card p {
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+
+  .join-section {
+    padding: 50px 20px;
+  }
+
+  .join-section h2 {
+    font-size: 28px;
+  }
+
+  .join-section p {
+    font-size: 16px;
+  }
+
+  .join-button {
+    font-size: 14px;
+  }
+
+  footer {
+    padding: 35px 18px;
+  }
+
+  footer h3 {
+    font-size: 18px;
+  }
+
+  footer .tagline {
+    font-size: 13px;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    margin: 0 6px;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .brand img {
+    width: 46px;
+    height: 46px;
+  }
+
+  nav {
+    gap: 9px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero-content h1 {
+    font-size: 25px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr 1fr;
   }
 }
 </style>
