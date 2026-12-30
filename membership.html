@@ -1,1 +1,771 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Join Young Intellectuals and Civic Advocates. Explore membership opportunities and apply for available organizational positions.">
+<title>Membership | Join YICA</title>
+
+<style>
+:root {
+    --maroon: #701f35;
+    --navy: #172c4d;
+    --gold: #b99a55;
+    --cream: #faf8f2;
+    --white: #ffffff;
+    --text: #292929;
+    --green: #356b50;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+    background-color: var(--cream);
+    background-image: url("Background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: rgba(255,255,255,0.96);
+    text-align: center;
+    padding: 25px 5% 15px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.org-name {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--maroon);
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--navy);
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    max-height: 340px;
+    object-fit: cover;
+    object-position: center;
+}
+
+nav {
+    background: var(--maroon);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 8px;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.search-area {
+    background: var(--navy);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.search-area input {
+    width: min(550px, 75%);
+    padding: 13px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-area button {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    background: rgba(255,255,255,0.96);
+    border-left: 7px solid var(--maroon);
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.page-heading h1 {
+    color: var(--maroon);
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    font-size: 17px;
+    color: var(--navy);
+}
+
+.intro,
+.info-section {
+    background: rgba(255,255,255,0.97);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #e7dfcf;
+    border-radius: 8px;
+}
+
+.intro h2,
+.info-section h2 {
+    color: var(--navy);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.intro p,
+.info-section p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+.highlight {
+    background: #f5f0e5;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 28px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.highlight h2 {
+    color: var(--maroon);
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.highlight p {
+    font-size: 16px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-title {
+    color: var(--maroon);
+    font-size: 27px;
+    margin: 38px 0 18px;
+    font-weight: 900;
+}
+
+.position-group {
+    background: rgba(255,255,255,0.97);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e7dfcf;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.position-group h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.position-group ul {
+    padding-left: 23px;
+}
+
+.position-group li {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.availability {
+    display: inline-block;
+    background: #e7f1e9;
+    color: var(--green);
+    padding: 5px 11px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.unavailable {
+    display: inline-block;
+    background: #f3e8e8;
+    color: var(--maroon);
+    padding: 5px 11px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.position-note {
+    color: #555;
+    font-size: 14px !important;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+.application {
+    background: rgba(255,255,255,0.98);
+    padding: 28px;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    margin-top: 35px;
+}
+
+.application h2 {
+    color: var(--maroon);
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.application p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.form-link {
+    display: inline-block;
+    background: var(--maroon);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 13px 20px;
+    border-radius: 5px;
+    margin: 10px 0 20px;
+}
+
+.form-link:hover {
+    background: var(--navy);
+}
+
+.form-container {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+}
+
+.form-container iframe {
+    width: 100%;
+    height: 1500px;
+    border: none;
+    display: block;
+}
+
+.faq {
+    background: rgba(255,255,255,0.97);
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.faq h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.faq-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #e5dfd4;
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.faq-item h3 {
+    color: var(--maroon);
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.faq-item p {
+    font-size: 15px;
+}
+
+.closing {
+    margin-top: 30px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid var(--gold);
+}
+
+.closing h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: var(--maroon);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer strong {
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .org-name {
+        font-size: 21px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .banner {
+        max-height: 190px;
+    }
+
+    nav {
+        padding: 8px 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .search-area input {
+        width: 70%;
+        font-size: 13px;
+    }
+
+    .search-area button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    main {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .page-heading p,
+    .intro p,
+    .info-section p,
+    .highlight p {
+        font-size: 15px;
+    }
+
+    .intro h2,
+    .info-section h2,
+    .highlight h2,
+    .section-title,
+    .application h2 {
+        font-size: 22px;
+    }
+
+    .position-group h3 {
+        font-size: 19px;
+    }
+
+    .position-group li {
+        font-size: 14px;
+    }
+
+    .form-container iframe {
+        height: 1550px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="22221.png" alt="YICA Official Logo" class="logo">
+    <div class="org-name">YOUNG INTELLECTUALS AND CIVIC ADVOCATES</div>
+    <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+</header>
+
+<img src="20261219_232113_0000.png" alt="YICA Official Banner" class="banner">
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="team.html">MEET THE TEAM</a>
+    <a href="news.html">NEWS</a>
+    <a href="programs.html">PROGRAMS</a>
+    <a href="events.html">EVENTS</a>
+    <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+    <a href="advocacy.html">ADVOCACY</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="membership.html" class="active">MEMBERSHIP</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="search-area">
+    <input type="text" id="searchInput" placeholder="Search membership opportunities...">
+    <button onclick="searchContent()">SEARCH</button>
+</div>
+
+<main>
+
+    <section class="page-heading">
+        <h1>JOIN YICA</h1>
+        <p>Become Part of a Community That Thinks, Engages, and Advocates.</p>
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to YICA Membership</h2>
+        <p>
+            Young Intellectuals and Civic Advocates (YICA) welcomes
+            individuals who are interested in intellectual development,
+            research, civic education, leadership, meaningful discussions,
+            and social participation. Membership is open to all interested
+            individuals who are willing to contribute to the organization's
+            vision, mission, objectives, and values.
+        </p>
+        <br>
+        <p>
+            Whether your interests are in academics, research,
+            communications, organizational management, public engagement,
+            or advocacy, YICA provides opportunities to participate,
+            collaborate, develop skills, and contribute to meaningful
+            organizational initiatives.
+        </p>
+    </section>
+
+    <section class="highlight">
+        <h2>Membership Is Open to All!</h2>
+        <p>
+            You do not need to hold a particular academic degree or
+            professional background to express your interest in joining
+            YICA. We welcome individuals from different educational,
+            professional, and personal backgrounds who share an interest
+            in learning, engagement, and advocacy.
+        </p>
+    </section>
+
+    <section class="info-section">
+        <h2>Why Join YICA?</h2>
+        <p>
+            By becoming part of YICA, members can participate in
+            intellectual discussions, contribute to research and
+            publications, engage in civic and social awareness efforts,
+            collaborate with fellow members, and gain opportunities
+            for leadership and organizational involvement.
+        </p>
+    </section>
+
+    <h2 class="section-title">Available Organizational Positions</h2>
+
+    <section class="info-section">
+        <p>
+            In addition to general membership, YICA is accepting
+            applications for the following available organizational
+            positions. Interested applicants may indicate their
+            preferred position in the official membership application
+            form.
+        </p>
+    </section>
+
+    <div id="positions">
+
+        <section class="position-group">
+            <h3>Office of the Vice President for Internal Affairs</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Membership and Recruitment</li>
+                <li>Committee on Member Development</li>
+                <li>Committee on Membership Welfare</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>Office of the Vice President for External Relations</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Institutional Partnerships</li>
+                <li>Committee on Public Relations</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>Office of the Vice President for Operations and Digital Systems</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Digital Platforms and Systems</li>
+                <li>Committee on Technical Issues and Support</li>
+                <li>Committee on Logistics and Operations</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>Office of the Vice President for Communications and Creatives</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Social Media Management</li>
+                <li>Committee on Graphics and Multimedia</li>
+                <li>Committee on Documentation and Media Coverage</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>Office of the Vice President for Academics, Research, and Publications</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Academic Affairs</li>
+                <li>Committee on Research and Policy Studies</li>
+                <li>Committee on Publications and Editorial</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>Office of the Vice President for Advocacy and Community Engagement</h3>
+            <span class="availability">POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Committee on Advocacy and Campaigns</li>
+                <li>Committee on Community Outreach and Extension</li>
+                <li>Committee on Civic Education and Engagement</li>
+            </ul>
+        </section>
+
+        <section class="position-group">
+            <h3>YICA Senate</h3>
+            <span class="availability">9 POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Senate President</li>
+                <li>Senate President Pro Tempore</li>
+                <li>Senate Majority Leader</li>
+                <li>Senate Minority Leader</li>
+                <li>Senators — Five (5) positions</li>
+            </ul>
+            <p class="position-note">
+                The Senate has nine (9) positions in total, including
+                its presiding officers, leadership positions, and
+                five senator positions.
+            </p>
+        </section>
+
+        <section class="position-group">
+            <h3>Independent Ethics Office</h3>
+            <span class="availability">4 POSITIONS AVAILABLE</span>
+            <ul>
+                <li>Deputy Ethics Officer</li>
+                <li>Ethics Committee Members — Three (3) positions</li>
+            </ul>
+            <p class="position-note">
+                The Chief Ethics Officer position is already occupied.
+                The Independent Ethics Office has five (5) positions
+                in total, with four (4) currently available.
+            </p>
+        </section>
+
+        <section class="position-group">
+            <h3>Other Executive and Vice Presidential Positions</h3>
+            <span class="unavailable">NOT CURRENTLY AVAILABLE</span>
+            <p>
+                The positions of President, Executive Vice President,
+                and all six Vice Presidents are already occupied.
+                These offices are therefore not included in the
+                current recruitment of organizational officers.
+            </p>
+        </section>
+
+    </div>
+
+    <section class="info-section">
+        <h2>General Membership</h2>
+        <p>
+            Interested individuals who do not wish to apply for a
+            specific organizational position may still apply as
+            general members. General membership provides an
+            opportunity to become part of YICA, participate in
+            organizational initiatives, and contribute to its
+            activities and objectives.
+        </p>
+    </section>
+
+    <section class="application" id="application">
+        <h2>Become a YICA Member</h2>
+        <p>
+            Ready to join? Complete the official YICA Membership
+            Application Form below. Please provide accurate
+            information and indicate your preferred organizational
+            position, if applicable.
+        </p>
+
+        <a class="form-link"
+           href="https://forms.gle/91b4rH8SyPqw7PFbA"
+           target="_blank"
+           rel="noopener noreferrer">
+           OPEN MEMBERSHIP APPLICATION FORM
+        </a>
+
+        <div class="form-container">
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSezjClLvvP88DodMALD3gC0uhaey5onCXZ648of_xRdt_GCXQ/viewform?embedded=true"
+                title="YICA Membership Application Form"
+                loading="lazy">
+                Loading…
+            </iframe>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <h3>1. Who can join YICA?</h3>
+            <p>
+                Membership is open to all interested individuals
+                who are willing to support the organization's
+                vision, mission, objectives, and values.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>2. Do I need to apply for an organizational position?</h3>
+            <p>
+                No. Applicants may express interest in general
+                membership without applying for a specific
+                organizational position.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>3. Can I apply for more than one position?</h3>
+            <p>
+                Please indicate your position preference and any
+                other relevant interests in the application form.
+                The YICA Secretariat may review your qualifications
+                and preferences during the application process.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>4. Does submitting the form guarantee acceptance?</h3>
+            <p>
+                Submission of an application does not automatically
+                guarantee membership or appointment to a position.
+                Applications will be subject to the organization's
+                review and applicable membership procedures.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>5. How can I apply?</h3>
+            <p>
+                Complete the embedded YICA Membership Application
+                Form on this page or use the button above to open
+                the form directly.
+            </p>
+        </div>
+    </section>
+
+    <section class="closing">
+        <h2>Your Ideas. Your Voice. Your Contribution.</h2>
+        <p>
+            Be part of a community that values knowledge,
+            meaningful engagement, and responsible advocacy.
+        </p>
+        <br>
+        <strong>THINK. ENGAGE. ADVOCATE.</strong>
+    </section>
+
+</main>
+
+<footer>
+    <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+    <p>THINK. ENGAGE. ADVOCATE.</p>
+    <p>© 2026 YICA. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchContent() {
+    const input = document.getElementById("searchInput");
+    const query = input.value.toLowerCase().trim();
+
+    const groups = document.querySelectorAll(".position-group");
+
+    groups.forEach(group => {
+        const content = group.innerText.toLowerCase();
+        group.style.display = content.includes(query) ? "block" : "none";
+    });
+
+    if (query === "") {
+        groups.forEach(group => group.style.display = "block");
+    }
+}
+
+document.getElementById("searchInput").addEventListener("keyup", function(event) {
+    if (event.key === "Enter") {
+        searchContent();
+    }
+});
+</script>
+
+</body>
+</html>
+
