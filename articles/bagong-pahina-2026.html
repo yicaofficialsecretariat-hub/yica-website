@@ -1,1 +1,452 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bagong Pahina, a literary article by AJ Lhux Ortencio, published by Young Intellectuals and Civic Advocates.">
+<title>Bagong Pahina | YICA</title>
+
+<style>
+:root {
+  --maroon: #701f35;
+  --dark-maroon: #4b1425;
+  --navy: #172c4b;
+  --gold: #b99a58;
+  --cream: #fbf9f4;
+  --white: #ffffff;
+  --text: #292929;
+  --muted: #666666;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
+  background-color: var(--cream);
+  background-image: url("../Background.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER */
+
+header {
+  background: var(--white);
+  border-bottom: 3px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 18px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.brand img {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+}
+
+.brand-name {
+  color: var(--maroon);
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.brand-name small {
+  display: block;
+  color: var(--navy);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+nav a {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+nav a:hover {
+  color: var(--maroon);
+}
+
+/* ARTICLE */
+
+.article-container {
+  max-width: 900px;
+  margin: 55px auto;
+  padding: 0 22px;
+}
+
+.article-header {
+  text-align: center;
+  background: rgba(255,255,255,.97);
+  padding: 45px 30px 35px;
+  border-top: 5px solid var(--maroon);
+  border-bottom: 3px solid var(--gold);
+}
+
+.article-category {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.article-header h1 {
+  color: var(--maroon);
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.article-meta {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.8;
+}
+
+.article-divider {
+  width: 75px;
+  height: 3px;
+  background: var(--gold);
+  margin: 23px auto 0;
+}
+
+/* ILLUSTRATION */
+
+.article-illustration {
+  margin-top: 28px;
+  background: white;
+  padding: 12px;
+  box-shadow: 0 3px 14px rgba(0,0,0,.07);
+}
+
+.article-illustration img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ARTICLE BODY */
+
+.article-body {
+  background: rgba(255,255,255,.97);
+  padding: 45px 55px;
+  margin-top: 28px;
+  border-left: 4px solid var(--gold);
+  box-shadow: 0 3px 14px rgba(0,0,0,.05);
+}
+
+.article-body p {
+  font-size: 17px;
+  line-height: 2;
+  text-align: justify;
+  margin-bottom: 25px;
+}
+
+.article-body .opening-line {
+  color: var(--maroon);
+  font-weight: 900;
+  font-size: 19px;
+}
+
+.article-body .closing-line {
+  color: var(--navy);
+  font-weight: 900;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  background: var(--maroon);
+  color: white;
+  padding: 13px 23px;
+  border-bottom: 3px solid var(--gold);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.back-link:hover {
+  background: var(--navy);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark-maroon);
+  color: white;
+  padding: 42px 25px;
+  text-align: center;
+}
+
+footer h3 {
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+footer .tagline {
+  color: #e7d4a5;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #e5e0e0;
+  line-height: 1.8;
+}
+
+.footer-links {
+  margin: 18px 0;
+}
+
+.footer-links a {
+  font-size: 13px;
+  margin: 0 9px;
+  color: #e7d4a5;
+  font-weight: 900;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .header-container {
+    padding: 14px 12px;
+    gap: 14px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+
+  .brand img {
+    width: 52px;
+    height: 52px;
+  }
+
+  nav {
+    gap: 10px 13px;
+    padding: 0 5px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .article-container {
+    margin: 30px auto;
+    padding: 0 14px;
+  }
+
+  .article-header {
+    padding: 35px 18px 28px;
+  }
+
+  .article-header h1 {
+    font-size: 32px;
+  }
+
+  .article-meta {
+    font-size: 13px;
+  }
+
+  .article-body {
+    padding: 30px 22px;
+  }
+
+  .article-body p {
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: left;
+  }
+
+  .article-body .opening-line {
+    font-size: 17px;
+  }
+
+  footer {
+    padding: 35px 18px;
+  }
+
+  footer h3 {
+    font-size: 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+
+    <a href="../index.html" class="brand">
+      <img src="../22221.png" alt="Official YICA Logo">
+      <div class="brand-name">
+        YOUNG INTELLECTUALS<br>
+        AND CIVIC ADVOCATES
+        <small>YICA</small>
+      </div>
+    </a>
+
+    <nav>
+      <a href="../index.html">HOME</a>
+      <a href="../about.html">ABOUT US</a>
+      <a href="../team.html">MEET THE TEAM</a>
+      <a href="../news.html">NEWS</a>
+      <a href="../programs.html">PROGRAMS</a>
+      <a href="../events.html">EVENTS</a>
+      <a href="../knowledge-hub.html">KNOWLEDGE HUB</a>
+      <a href="../advocacy.html">ADVOCACY</a>
+      <a href="../gallery.html">GALLERY</a>
+      <a href="../membership.html">JOIN YICA</a>
+      <a href="../contact.html">CONTACT</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <article class="article-container">
+
+    <div class="article-header">
+
+      <div class="article-category">
+        YICA LITERARY PUBLICATION
+      </div>
+
+      <h1>BAGONG PAHINA</h1>
+
+      <div class="article-meta">
+        Writer: AJ Lhux Ortencio<br>
+        December 28, 2026
+      </div>
+
+      <div class="article-divider"></div>
+
+    </div>
+
+    <div class="article-illustration">
+      <img
+        src="bagong-pahina-illustration.png"
+        alt="Illustration for the literary article Bagong Pahina"
+      >
+    </div>
+
+    <div class="article-body">
+
+      <p class="opening-line">
+        Hindi lahat ng pagdiriwang ay masaya, at hindi lahat ng tao ay may pagkakataong magsaya.
+      </p>
+
+      <p>
+        "Bakit sila ay masaya, tapos tayo ay nagdurusa?"
+      </p>
+
+      <p>
+        Isang tanong na nagmumula sa isang batang mula sa pamilyang hindi na kumpleto at patuloy na naghahanap ng kasagutan sa gitna ng kanilang pangungulila.
+      </p>
+
+      <p>
+        Sa bawat sulok ng tahanan, may mga bakanteng upuang minsan inookupahan ng mga taong nagbigay ng saya, pagmamahal, at masasayang alaala sa kanilang pamilya. May mga anak na naghihintay pa ring marinig ang tinig ng kanilang mga magulang, at may mga magulang namang nangangarap na muling mayakap ang mga anak na hindi na nila makakasama sa pagsalubong ng bagong taon.
+      </p>
+
+      <p>
+        Sa gitna ng makukulay na ilaw, masasayang tugtugin, at malalakas na paputok, huwag sana nating kalimutan ang mga taong pilit na itinatago ang kanilang lungkot sa likod ng mga ngiti.
+      </p>
+
+      <p>
+        Gayunpaman, sa kabila ng sakit at pangungulila, nawa'y magkaroon pa rin sila ng lakas na harapin ang panibagong taon at tanggapin na ang ilang alaala ay mananatili na lamang sa kanilang puso.
+      </p>
+
+      <p>
+        Sa panibagong yugto ng ating buhay, nawa'y ang bawat tahanan ay mapuno ng pagmamahalan, kapayapaan, at pag-asa, at nawa'y kahit hindi kumpleto ang bawat pamilya, manatiling buo ang pagmamahalan sa kanilang mga puso.
+      </p>
+
+      <a href="../news.html" class="back-link">
+        ← BACK TO NEWS AND PUBLICATIONS
+      </a>
+
+    </div>
+
+  </article>
+
+</main>
+
+<footer>
+
+  <h3>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h3>
+
+  <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+
+  <div class="footer-links">
+    <a href="../index.html">HOME</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../news.html">NEWS</a>
+    <a href="../contact.html">CONTACT</a>
+  </div>
+
+  <p>
+    An inclusive platform for intellectual growth, civic engagement,
+    research, advocacy, and community service.
+  </p>
+
+  <p style="margin-top:15px;">
+    © 2026 Young Intellectuals and Civic Advocates (YICA).
+    All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
+
