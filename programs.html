@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Explore the programs, activities, and proposed initiatives of Young Intellectuals and Civic Advocates (YICA).">
+
+<title>Programs and Activities | YICA</title>
+
+<style>
+:root {
+    --maroon: #701f35;
+    --navy: #172b49;
+    --gold: #b69a58;
+    --cream: #faf8f2;
+    --white: #ffffff;
+    --text: #333333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--cream);
+    background-image: url("Background.png");
+    background-repeat: repeat;
+    background-size: 500px;
+    line-height: 1.7;
+}
+
+header {
+    background: rgba(255,255,255,0.96);
+    border-bottom: 3px solid var(--gold);
+    padding: 18px 5%;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.org-name {
+    color: var(--maroon);
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.tagline {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+nav {
+    background: var(--maroon);
+    padding: 12px 4%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 9px 11px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.search-container {
+    background: rgba(255,255,255,0.95);
+    padding: 12px 5%;
+    text-align: right;
+}
+
+.search-container input {
+    padding: 9px 12px;
+    width: 220px;
+    max-width: 65%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.search-container button {
+    padding: 9px 15px;
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: var(--maroon);
+    font-size: 34px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.gold-line {
+    width: 90px;
+    height: 4px;
+    background: var(--gold);
+    margin: 15px auto;
+}
+
+.page-heading p {
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.content-section {
+    background: rgba(255,255,255,0.96);
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: 8px;
+    border: 1px solid #e5dfd2;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.content-section h2 {
+    color: var(--maroon);
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.content-section p {
+    font-size: 15px;
+    text-align: justify;
+}
+
+.status {
+    border-left: 5px solid var(--gold);
+    background: #f7f3e9;
+    padding: 18px 22px;
+    margin-top: 20px;
+}
+
+.status-label {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 3px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.suggestion-section {
+    text-align: center;
+}
+
+.suggestion-section h2 {
+    text-align: center;
+}
+
+.form-intro {
+    max-width: 760px;
+    margin: 0 auto 25px;
+    text-align: center !important;
+}
+
+.form-wrapper {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #e3dfd5;
+    border-radius: 8px;
+    background: white;
+}
+
+.form-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 1684px;
+    border: none;
+}
+
+.closing {
+    text-align: center;
+    color: var(--navy);
+    font-weight: bold;
+    padding: 25px 10px;
+}
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 45px;
+}
+
+footer strong {
+    color: #e3c77e;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+@media (max-width: 700px) {
+    .header-content {
+        gap: 12px;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .org-name {
+        font-size: 17px;
+    }
+
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    nav {
+        justify-content: flex-start;
+        padding: 10px;
+        gap: 3px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 14px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .content-section {
+        padding: 22px 18px;
+    }
+
+    .content-section h2 {
+        font-size: 20px;
+    }
+
+    .content-section p {
+        font-size: 14px;
+    }
+
+    .search-container {
+        text-align: center;
+    }
+
+    .form-wrapper iframe {
+        height: 1750px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="22221.png" alt="YICA Logo" class="logo">
+
+        <div>
+            <div class="org-name">
+                YOUNG INTELLECTUALS AND CIVIC ADVOCATES
+            </div>
+            <div class="tagline">
+                THINK. ENGAGE. ADVOCATE.
+            </div>
+        </div>
+    </div>
+</header>
+
+<img src="20261219_232113_0000.png"
+     alt="YICA Official Banner"
+     class="banner">
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="team.html">MEET THE TEAM</a>
+    <a href="news.html">NEWS AND PUBLICATIONS</a>
+    <a href="programs.html" class="active">PROGRAMS AND ACTIVITIES</a>
+    <a href="events.html">EVENTS CALENDAR</a>
+    <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+    <a href="advocacy.html">ADVOCACY CORNER</a>
+    <a href="gallery.html">MEDIA GALLERY</a>
+    <a href="membership.html">JOIN YICA</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
+<div class="search-container">
+    <form action="https://www.google.com/search" method="GET" target="_blank">
+        <input type="search" name="q" placeholder="Search YICA website...">
+        <button type="submit">SEARCH</button>
+    </form>
+</div>
+
+<main>
+
+    <div class="page-heading">
+        <h1>PROGRAMS AND ACTIVITIES</h1>
+        <div class="gold-line"></div>
+        <p>Developing Ideas. Creating Opportunities. Inspiring Action.</p>
+    </div>
+
+    <section class="content-section">
+        <h2>Our Programs and Activities</h2>
+
+        <p>
+            Young Intellectuals and Civic Advocates (YICA) recognizes
+            the importance of meaningful programs and activities in
+            promoting intellectual growth, youth development, civic
+            awareness, research, advocacy, and community engagement.
+        </p>
+
+        <p>
+            Through collaborative initiatives and purposeful
+            undertakings, YICA aims to provide opportunities for young
+            individuals to learn, participate, develop their abilities,
+            and contribute positively to society.
+        </p>
+
+        <div class="status">
+            <span class="status-label">ORGANIZATIONAL UPDATE</span>
+
+            <h2>Our Initial Programs Are in Development</h2>
+
+            <p>
+                As a newly established organization, YICA is currently
+                developing its initial programs, projects, and
+                organizational activities. At present, there are no
+                officially conducted or completed programs to feature
+                in this section.
+            </p>
+
+            <p>
+                We look forward to introducing initiatives that reflect
+                our organization's vision, mission, and commitment to
+                intellectual development and meaningful civic
+                participation.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section suggestion-section">
+        <h2>Suggest a Program or Activity</h2>
+
+        <div class="gold-line"></div>
+
+        <p class="form-intro">
+            Have an idea that could make a difference?
+            YICA welcomes suggestions from visitors, young individuals,
+            and members of the community. Your ideas may help shape
+            our future programs, projects, and activities.
+        </p>
+
+        <p class="form-intro">
+            Share your proposed initiative through the form below.
+            Whether it focuses on education, leadership, research,
+            civic engagement, advocacy, or community service,
+            we would love to hear your suggestions.
+        </p>
+
+        <div class="form-wrapper">
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLScEHVFvZ0_i28Zol2Ri2rUjpASktjYu_jadtuz9TNcIp78pwQ/viewform?embedded=true"
+                title="YICA Program and Activity Suggestions Form"
+                loading="lazy">
+                Loading…
+            </iframe>
+        </div>
+    </section>
+
+    <div class="closing">
+        <p>
+            Every meaningful initiative begins with an idea.
+            Share yours and help shape the future of YICA.
+        </p>
+
+        <p>THINK. ENGAGE. ADVOCATE.</p>
+    </div>
+
+</main>
+
+<footer>
+    <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+    <p>THINK. ENGAGE. ADVOCATE.</p>
+    <p>© 2026 YICA. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
