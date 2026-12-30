@@ -62,13 +62,14 @@ header {
   margin: 0;
   font-size: clamp(22px, 3vw, 34px);
   font-weight: 900;
+  line-height: 1.3;
 }
 
 .header-title p {
   color: var(--navy);
   margin: 4px 0 0;
   font-size: 14px;
-  font-weight: bold;
+  font-weight: 900;
   letter-spacing: 2px;
 }
 
@@ -93,7 +94,7 @@ nav a {
   text-decoration: none;
   padding: 9px 13px;
   font-size: 13px;
-  font-weight: bold;
+  font-weight: 900;
   border-radius: 4px;
   transition: 0.2s;
 }
@@ -129,8 +130,9 @@ nav a.active {
   border: none;
   padding: 12px 18px;
   border-radius: 5px;
-  font-weight: bold;
+  font-weight: 900;
   cursor: pointer;
+  font-family: inherit;
 }
 
 main {
@@ -222,12 +224,13 @@ main {
   font-size: 17px;
   line-height: 1.4;
   margin: 5px 0;
+  font-weight: 900;
 }
 
 .position {
   color: var(--navy);
   font-size: 13px;
-  font-weight: bold;
+  font-weight: 900;
   margin: 5px 0 12px;
 }
 
@@ -289,6 +292,7 @@ footer {
 footer h3 {
   color: #e4cb8a;
   margin: 0 0 8px;
+  font-weight: 900;
 }
 
 footer p {
@@ -309,6 +313,10 @@ footer p {
   .logo {
     width: 70px;
     height: 70px;
+  }
+
+  .header-title h1 {
+    font-size: 20px;
   }
 
   .header-title p {
@@ -370,6 +378,10 @@ footer p {
   .section-title {
     font-size: 22px;
   }
+
+  .office-heading {
+    font-size: 17px;
+  }
 }
 
 @media (max-width: 360px) {
@@ -410,7 +422,7 @@ footer p {
 </nav>
 
 <div class="search-area">
-  <input type="text" id="teamSearch" placeholder="Search officers or positions...">
+  <input type="text" id="teamSearch" placeholder="Search officers or positions..." aria-label="Search officers or positions">
   <button onclick="searchTeam()">SEARCH</button>
 </div>
 
@@ -490,10 +502,9 @@ footer p {
       </p>
     </div>
 
-    <div class="team-card searchable">
-      <img src="officers/organization-treasurer.png" alt="Organization Treasurer">
-      <h3>Reymark Nesperos</h3>
-      <div class="position">Organization Treasurer</div>
+    <div class="team-card searchable vacant-card">
+      <h3>Treasurer</h3>
+      <div class="vacant-label">VACANT</div>
       <p>
         Manages the organization's funds and financial records. The Treasurer
         oversees the recording of income and expenditures, safeguards
@@ -512,9 +523,10 @@ footer p {
       </p>
     </div>
 
-    <div class="team-card searchable vacant-card">
-      <h3>Auditor</h3>
-      <div class="vacant-label">VACANT</div>
+    <div class="team-card searchable">
+      <img src="officers/organization-treasurer.png" alt="Auditor">
+      <h3>Reymark Nesperos</h3>
+      <div class="position">Auditor</div>
       <p>
         Examines and reviews financial records, transactions, and reports
         to help ensure accuracy, accountability, transparency, and
@@ -593,8 +605,8 @@ footer p {
     </div>
 
     <div class="team-card searchable">
-      <img src="officers/vp-advocacy-and-community-engagement.png" alt="Vice President for Advocacy and Community Engagement">
-      <h3>Nina Paraji</h3>
+      <img src="officers/vp-advocacy-and-community-engagement.png" alt="Default profile image for Nina Praji">
+      <h3>Nina Praji</h3>
       <div class="position">Vice President for Advocacy and Community Engagement</div>
       <p>
         Coordinates advocacy programs, civic engagement, and community
@@ -1056,7 +1068,7 @@ footer p {
 
 <footer>
   <h3>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h3>
-  <p>THINK. ENGAGE. ADVOCATE.</p>
+  <p><strong>THINK. ENGAGE. ADVOCATE.</strong></p>
   <p>Building an intellectually empowered and civically engaged youth.</p>
   <p>&copy; 2026 Young Intellectuals and Civic Advocates. All Rights Reserved.</p>
 </footer>
