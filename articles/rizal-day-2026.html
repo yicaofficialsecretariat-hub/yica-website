@@ -1,1 +1,339 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Buhay ang Diwa ni Rizal - A YICA commemorative article for Rizal Day 2026.">
+<title>Buhay ang Diwa ni Rizal | YICA</title>
+
+<style>
+:root {
+  --maroon: #701f35;
+  --navy: #172c4c;
+  --gold: #b99754;
+  --cream: #f8f5ed;
+  --text: #292929;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text);
+  background-color: var(--cream);
+  background-image: url("../Background.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  background: rgba(255,255,255,0.94);
+  border-bottom: 3px solid var(--gold);
+  text-align: center;
+  padding: 18px 20px;
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+  object-fit: contain;
+}
+
+.org-name {
+  color: var(--maroon);
+  font-size: 23px;
+  font-weight: bold;
+  margin: 8px 0 2px;
+}
+
+.tagline {
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  background: var(--maroon);
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  margin: 0 13px;
+}
+
+nav a:hover {
+  color: #e6cc91;
+}
+
+.container {
+  max-width: 900px;
+  width: 92%;
+  margin: 38px auto;
+}
+
+.article-card {
+  background: rgba(255,255,255,0.96);
+  padding: 38px 45px;
+  border-radius: 10px;
+  border-top: 5px solid var(--maroon);
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.category {
+  color: var(--maroon);
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+h1 {
+  color: var(--maroon);
+  font-size: 34px;
+  line-height: 1.3;
+  margin: 0 0 18px;
+  font-weight: bold;
+}
+
+.author-details {
+  border-left: 3px solid var(--gold);
+  padding-left: 15px;
+  margin: 20px 0 25px;
+}
+
+.author-name {
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.author-position,
+.date {
+  font-size: 14px;
+  color: #666;
+}
+
+.illustration {
+  margin: 28px 0 8px;
+  text-align: center;
+}
+
+.illustration img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+.image-placeholder {
+  min-height: 280px;
+  border: 2px dashed var(--gold);
+  background: #f5f0e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  color: var(--navy);
+  text-align: center;
+}
+
+.illustrator-credit {
+  text-align: right;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.article-body {
+  margin-top: 32px;
+}
+
+.article-body h2 {
+  color: var(--maroon);
+  font-size: 19px;
+  font-weight: bold;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.article-body p {
+  font-size: 17px;
+  line-height: 1.9;
+  text-align: justify;
+  margin-bottom: 22px;
+}
+
+.article-ending {
+  color: var(--maroon);
+  font-weight: bold;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  color: var(--maroon);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+}
+
+footer strong {
+  color: #e6cc91;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+    font-size: 15px;
+  }
+
+  .article-card {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .article-body p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
+  }
+
+  .image-placeholder {
+    min-height: 190px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="../22221.png" alt="YICA Logo" class="logo">
+  <div class="org-name">YOUNG INTELLECTUALS AND CIVIC ADVOCATES</div>
+  <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+</header>
+
+<nav>
+  <a href="../index.html">HOME</a>
+  <a href="../about.html">ABOUT US</a>
+  <a href="../team.html">OUR TEAM</a>
+  <a href="../news.html">NEWS &amp; UPDATES</a>
+</nav>
+
+<main class="container">
+
+<article class="article-card">
+
+  <div class="category">YICA PUBLICATION | RIZAL DAY 2026</div>
+
+  <h1>Buhay ang Diwa ni Rizal</h1>
+
+  <div class="author-details">
+    <div class="author-name">Mar Eiler Barquin</div>
+    <div class="author-position">
+      VP for Academic Research and Publications
+    </div>
+    <div class="date">December 30, 2026</div>
+  </div>
+
+  <div class="illustration">
+    <div class="image-placeholder">
+      <div>
+        <strong>ARTICLE ILLUSTRATION</strong>
+        <p>Official YICA commemorative artwork</p>
+        <small>Illustration will be displayed here.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="illustrator-credit">
+    Illustration and Layout by John Andrei Soriano<br>
+    Committee on Graphics and Multimedia
+  </div>
+
+  <div class="article-body">
+
+    <h2>FULL ARTICLE</h2>
+
+    <p>
+      Ang kanyang tinig man ay tuluyan nang natahimik, ang kanyang mga aral ay mananatiling buhay at mananaig.
+    </p>
+
+    <p>
+      Ngayong ika-30 ng Disyembre, ating ginugunita ang Araw ni Dr. José Rizal, isang bayaning hindi natakot gamitin ang kanyang talino at panulat upang ipaglaban ang ating bayan. Sa kabila ng mga pagsubok na kanyang hinarap, nanatili siyang matatag sa kanyang paniniwala na ang bawat Pilipino ay nararapat magkaroon ng kalayaan, karapatan, at magandang kinabukasan.
+    </p>
+
+    <p>
+      Ngunit higit pa sa pag-alala sa kanyang mga nagawa, mahalagang balikan natin ang mga aral na iniwan niya. Sa panahon ngayon, marami pa ring suliraning kinakaharap ang ating bansa. Kaya naman, bilang mga Pilipino, responsibilidad nating maging mulat, matapang, at handang tumindig para sa kung ano ang tama.
+    </p>
+
+    <p>
+      Bilang kabataan, hindi natin kailangang maging tanyag o gumawa ng malalaking bagay upang maipakita ang pagmamahal sa bayan. Minsan, nagsisimula ito sa simpleng pagiging responsable, pagpapahalaga sa edukasyon, paggalang sa kapwa, at hindi pananahimik sa harap ng mga maling gawain.
+    </p>
+
+    <p>
+      Huwag nating hayaang makalimutan ang mga sakripisyo ng ating mga bayani. Sa halip, gawin natin itong inspirasyon upang maging mas mabuting mamamayan at makatulong sa pagbuo ng mas maayos na kinabukasan para sa susunod na henerasyon.
+    </p>
+
+    <p>
+      Dahil ang pagmamahal sa bayan ay hindi lamang sinasabi, ito ay pinatutunayan sa ating mga ginagawa. Sa bawat Pilipinong patuloy na nangangarap at kumikilos para sa bayan, buhay ang diwa ni Rizal.
+    </p>
+
+    <p class="article-ending">
+      Mabuhay ang alaala ni Dr. José Rizal! Mabuhay ang Pilipinas!
+    </p>
+
+  </div>
+
+  <a href="../news.html" class="back-link">
+    ← Back to News &amp; Updates
+  </a>
+
+</article>
+
+</main>
+
+<footer>
+  <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+  <p>THINK. ENGAGE. ADVOCATE.</p>
+  <p>© 2026 YICA. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
