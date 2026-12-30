@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meet the officers and organizational leadership of Young Intellectuals and Civic Advocates.">
+<title>Meet the Team | YICA</title>
+
+<style>
+:root {
+  --maroon: #701f35;
+  --navy: #172b4d;
+  --gold: #b99a52;
+  --cream: #fbfaf6;
+  --white: #ffffff;
+  --text: #30343b;
+  --muted: #666b73;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Century Gothic", Arial, sans-serif;
+  color: var(--text);
+  background-color: var(--cream);
+  background-image: url("Background.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  line-height: 1.7;
+}
+
+header {
+  background: rgba(255,255,255,0.94);
+  border-bottom: 4px solid var(--gold);
+}
+
+.header-top {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.header-title h1 {
+  color: var(--maroon);
+  margin: 0;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 900;
+}
+
+.header-title p {
+  color: var(--navy);
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.banner {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+nav {
+  background: var(--maroon);
+  padding: 12px 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 9px 13px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.search-area {
+  max-width: 1100px;
+  margin: 28px auto 10px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.search-area input {
+  width: 280px;
+  max-width: 70%;
+  padding: 12px;
+  border: 1px solid #c8c3b8;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.search-area button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 20px 60px;
+}
+
+.page-heading {
+  text-align: center;
+  margin: 20px auto 40px;
+}
+
+.page-heading h2 {
+  color: var(--maroon);
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 8px;
+  font-weight: 900;
+}
+
+.page-heading p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+}
+
+.section-title {
+  color: var(--maroon);
+  font-size: 25px;
+  font-weight: 900;
+  text-align: center;
+  margin: 55px 0 10px;
+}
+
+.section-description {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 28px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.office-heading {
+  color: var(--navy);
+  font-size: 21px;
+  font-weight: 900;
+  border-left: 5px solid var(--gold);
+  padding: 8px 15px;
+  margin: 38px 0 20px;
+  background: rgba(255,255,255,0.75);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.team-card {
+  background: rgba(255,255,255,0.96);
+  border: 1px solid #e4dfd3;
+  border-top: 5px solid var(--maroon);
+  border-radius: 9px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.team-card img {
+  width: 100%;
+  max-width: 190px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 7px;
+  border: 2px solid var(--gold);
+  margin-bottom: 14px;
+}
+
+.team-card h3 {
+  color: var(--maroon);
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 5px 0;
+}
+
+.position {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: bold;
+  margin: 5px 0 12px;
+}
+
+.team-card p {
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 8px 0 0;
+  text-align: left;
+}
+
+.vacant-card {
+  border-top-color: var(--gold);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 190px;
+}
+
+.vacant-label {
+  display: inline-block;
+  color: var(--maroon);
+  background: #f3ead4;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 900;
+  margin: 10px auto;
+}
+
+.committee-block {
+  margin: 25px 0 35px;
+  padding: 22px;
+  background: rgba(255,255,255,0.65);
+  border: 1px solid #e4dfd3;
+  border-radius: 8px;
+}
+
+.committee-title {
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 900;
+  margin: 0 0 18px;
+  text-align: center;
+}
+
+.committee-block .team-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 5px solid var(--gold);
+}
+
+footer h3 {
+  color: #e4cb8a;
+  margin: 0 0 8px;
+}
+
+footer p {
+  font-size: 13px;
+  margin: 5px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .header-top {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .header-title p {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  nav {
+    gap: 3px;
+  }
+
+  nav a {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  .search-area {
+    justify-content: center;
+  }
+
+  .search-area input {
+    width: 100%;
+  }
+
+  main {
+    padding: 15px 14px 45px;
+  }
+
+  .team-grid,
+  .committee-block .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .team-card {
+    padding: 12px;
+  }
+
+  .team-card img {
+    max-width: 100%;
+  }
+
+  .team-card h3 {
+    font-size: 14px;
+  }
+
+  .team-card p {
+    font-size: 12px;
+  }
+
+  .position {
+    font-size: 11px;
+  }
+
+  .committee-block {
+    padding: 13px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .team-grid,
+  .committee-block .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-top">
+    <img src="22221.png" alt="YICA Logo" class="logo">
+    <div class="header-title">
+      <h1>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h1>
+      <p>THINK. ENGAGE. ADVOCATE.</p>
+    </div>
+  </div>
+
+  <img src="20261219_232113_0000.png" alt="YICA Official Banner" class="banner">
+</header>
+
+<nav>
+  <a href="index.html">HOME</a>
+  <a href="about.html">ABOUT US</a>
+  <a href="team.html" class="active">MEET THE TEAM</a>
+  <a href="news.html">NEWS</a>
+  <a href="programs.html">PROGRAMS</a>
+  <a href="events.html">EVENTS</a>
+  <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+  <a href="advocacy.html">ADVOCACY</a>
+  <a href="gallery.html">GALLERY</a>
+  <a href="membership.html">MEMBERSHIP</a>
+  <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="search-area">
+  <input type="text" id="teamSearch" placeholder="Search officers or positions...">
+  <button onclick="searchTeam()">SEARCH</button>
+</div>
+
+<main>
+
+  <div class="page-heading">
+    <h2>MEET THE TEAM</h2>
+    <p>
+      Get to know the individuals behind Young Intellectuals and Civic Advocates.
+      Our officers and organizational units work together to advance intellectual
+      development, civic participation, research, advocacy, and meaningful
+      community engagement.
+    </p>
+  </div>
+
+  <h2 class="section-title">EXECUTIVE LEADERSHIP</h2>
+  <p class="section-description">
+    The executive leadership provides the overall direction, supervision,
+    and strategic guidance of the organization.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-card searchable">
+      <img src="officers/president.png" alt="President">
+      <h3>Pelagio Y. Monares Jr.</h3>
+      <div class="position">President</div>
+      <p>
+        Serves as the chief executive and overall head of YICA. The President
+        provides organizational direction, leads executive decision-making,
+        represents the organization, and ensures that its programs and
+        operations remain aligned with its vision, mission, and objectives.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/executive-vp.png" alt="Executive Vice President">
+      <h3>Ryan Giray</h3>
+      <div class="position">Executive Vice President</div>
+      <p>
+        Assists the President in the administration and supervision of the
+        organization. The Executive Vice President coordinates executive
+        officers, supports the implementation of organizational decisions,
+        and helps ensure continuity and coordination across YICA's offices.
+      </p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">ADMINISTRATIVE AND EXECUTIVE OFFICERS</h2>
+  <p class="section-description">
+    These officers support the organization's administrative, financial,
+    documentation, and accountability functions.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-card searchable">
+      <img src="officers/general-secretary.png" alt="General Secretary">
+      <h3>Justin Ramil</h3>
+      <div class="position">General Secretary</div>
+      <p>
+        Oversees official organizational records, correspondence, minutes,
+        resolutions, notices, and documentation. The General Secretary
+        maintains accurate records of meetings and decisions and supports
+        effective communication within the organization.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Assistant Secretary</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Assists the General Secretary in preparing, organizing, maintaining,
+        and safeguarding official documents, meeting records, and
+        organizational correspondence.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/organization-treasurer.png" alt="Organization Treasurer">
+      <h3>Reymark Nesperos</h3>
+      <div class="position">Organization Treasurer</div>
+      <p>
+        Manages the organization's funds and financial records. The Treasurer
+        oversees the recording of income and expenditures, safeguards
+        organizational resources, and promotes responsible and transparent
+        financial administration.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Assistant Treasurer</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Assists the Treasurer in financial documentation, monitoring of
+        transactions, preparation of financial reports, and other
+        responsibilities related to the organization's financial affairs.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Auditor</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Examines and reviews financial records, transactions, and reports
+        to help ensure accuracy, accountability, transparency, and
+        compliance with the organization's financial policies.
+      </p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">VICE PRESIDENTIAL OFFICES</h2>
+  <p class="section-description">
+    Each Vice Presidential Office oversees a specific area of organizational
+    administration and coordinates the committees under its supervision.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-card searchable">
+      <img src="officers/vp-internal-affairs.png" alt="Vice President for Internal Affairs">
+      <h3>Joseph Matthew Payong</h3>
+      <div class="position">Vice President for Internal Affairs</div>
+      <p>
+        Oversees internal organizational operations, membership relations,
+        member welfare, and internal coordination. The office promotes
+        organizational discipline, active participation, and a supportive
+        environment among members.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/vp-external-relations.png" alt="Vice President for External Relations">
+      <h3>Genbert Arsenal Jr.</h3>
+      <div class="position">Vice President for External Relations</div>
+      <p>
+        Leads the organization's external relations and institutional
+        engagement. The office develops partnerships, maintains connections
+        with universities and institutions, and represents YICA in
+        appropriate external activities.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/vp-operations-and-digital-systems.png" alt="Vice President for Operations and Digital Systems">
+      <h3>Russel Liban</h3>
+      <div class="position">Vice President for Operations and Digital Systems</div>
+      <p>
+        Supervises operational arrangements, digital platforms, and
+        organizational systems. The office supports the efficient
+        implementation of activities through technical coordination,
+        logistical planning, and digital management.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/vp-communications-creatives.png" alt="Vice President for Communications and Creatives">
+      <h3>Fhercival Louie Mental</h3>
+      <div class="position">Vice President for Communications and Creatives</div>
+      <p>
+        Oversees the organization's communication and creative initiatives.
+        The office helps maintain YICA's public identity through official
+        announcements, visual materials, digital content, and
+        communication-related activities.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/vp-acad-research-publi.png" alt="Vice President for Academics, Research and Publications">
+      <h3>Mar Eiler Barquin</h3>
+      <div class="position">Vice President for Academics, Research and Publications</div>
+      <p>
+        Leads academic enrichment, research development, and publication
+        initiatives. The office promotes intellectual discourse, research
+        engagement, knowledge production, and the dissemination of
+        educational and policy-related materials.
+      </p>
+    </div>
+
+    <div class="team-card searchable">
+      <img src="officers/vp-advocacy-and-community-engagement.png" alt="Vice President for Advocacy and Community Engagement">
+      <h3>Nina Paraji</h3>
+      <div class="position">Vice President for Advocacy and Community Engagement</div>
+      <p>
+        Coordinates advocacy programs, civic engagement, and community
+        outreach initiatives. The office encourages meaningful public
+        participation and develops activities that connect the
+        organization's advocacies with community needs.
+      </p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">COMMITTEES AND ORGANIZATIONAL UNITS</h2>
+  <p class="section-description">
+    The committees carry out specialized functions and support the work
+    of their respective Vice Presidential Offices.
+  </p>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR INTERNAL AFFAIRS</h3>
+
+    <h4 class="office-heading">Committee on Membership and Recruitment</h4>
+    <div class="team-grid">
+
+      <div class="team-card searchable">
+        <img src="officers/comm-membership-and-recruitment-gian.png" alt="Gian Von Sorra">
+        <h3>Gian Von Sorra</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Supports membership recruitment, member registration, and
+          initiatives that encourage participation and strengthen
+          the organization's membership base.
+        </p>
+      </div>
+
+      <div class="team-card searchable">
+        <img src="officers/comm-membership-and-recruitment-aldrin.png" alt="Aldrin Tabios">
+        <h3>Aldrin Tabios</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Assists in membership-related activities, recruitment efforts,
+          and the coordination of information and documentation
+          concerning organizational members.
+        </p>
+      </div>
+
+      <div class="team-card searchable">
+        <img src="officers/comm-membership-and-recruitment-val.png" alt="Val Christian Tianela">
+        <h3>Val Christian Tianela</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Helps promote member involvement and supports recruitment,
+          membership coordination, and activities designed to
+          strengthen organizational participation.
+        </p>
+      </div>
+
+    </div>
+
+    <h4 class="office-heading">Committee on Member Development</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Member Development</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Supports the growth and development of members through
+          orientation, capacity-building activities, leadership
+          development, and opportunities for organizational learning.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Membership Welfare</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Membership Welfare</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Helps promote member welfare, inclusivity, participation,
+          and a respectful organizational environment by identifying
+          concerns and supporting appropriate welfare initiatives.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR EXTERNAL RELATIONS</h3>
+
+    <h4 class="office-heading">Committee on Institutional Partnerships</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Institutional Partnerships</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Assists in identifying, developing, and maintaining partnerships
+          with academic institutions, organizations, agencies, and
+          other potential institutional collaborators.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Public Relations</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-public-relations.png" alt="Angelo Montevirgen">
+        <h3>Angelo Montevirgen</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Supports the organization's public relations efforts,
+          external communication, and the development of positive
+          relationships with individuals, institutions, and the public.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR OPERATIONS AND DIGITAL SYSTEMS</h3>
+
+    <h4 class="office-heading">Committee on Digital Platforms and Systems</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Digital Platforms and Systems</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Supports the maintenance and development of the organization's
+          digital platforms, online systems, and technological resources
+          for organizational communication and operations.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Technical Issues and Support</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Technical Issues and Support</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Provides technical assistance and helps address technology-related
+          concerns encountered during organizational activities,
+          digital operations, and online engagements.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Logistics and Operations</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Logistics and Operations</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Assists in logistical preparation, resource coordination,
+          venue arrangements, and operational requirements for
+          organizational programs and activities.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR COMMUNICATIONS AND CREATIVES</h3>
+
+    <h4 class="office-heading">Committee on Social Media Management</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Social Media Management</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Assists in managing the organization's official social media
+          platforms, publishing announcements, and maintaining
+          consistent and responsible online communication.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Graphics and Multimedia</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-graphics-and-multimedia.png" alt="John Andrei Soriano">
+        <h3>John Andrei Soriano</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Develops visual and multimedia materials that support
+          organizational communication, publications, announcements,
+          campaigns, and the overall visual identity of YICA.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Documentation and Media Coverage</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Documentation and Media Coverage</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Documents organizational activities and prepares photo,
+          video, and other media records for reporting, archiving,
+          and public information purposes.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR ACADEMICS, RESEARCH AND PUBLICATIONS</h3>
+
+    <h4 class="office-heading">Committee on Academic Affairs</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-academic-affairs.png" alt="Adrian Rosales">
+        <h3>Adrian Rosales</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Supports academic programs, educational discussions,
+          seminars, lectures, and other initiatives that promote
+          intellectual development and knowledge-sharing among members.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Research and Policy Studies</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-research-policy-studies.png" alt="Alyanna Zyn Lamoste">
+        <h3>Alyanna Zyn Lamoste</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Assists in research initiatives, policy analysis, and the
+          preparation of research-based materials that contribute
+          to informed discussions and evidence-based perspectives.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Publications and Editorial</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-publucations-editorial.png" alt="AJ Lhux Ortencio">
+        <h3>AJ Lhux Ortencio</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Supports the preparation, review, editing, and publication
+          of organizational articles, literary works, editorials,
+          academic materials, and other official written content.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="committee-block">
+    <h3 class="committee-title">OFFICE OF THE VICE PRESIDENT FOR ADVOCACY AND COMMUNITY ENGAGEMENT</h3>
+
+    <h4 class="office-heading">Committee on Advocacy and Campaigns</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-advocacy-and-campaigns.png" alt="Lie Aquino">
+        <h3>Lie Aquino</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Supports the planning and implementation of advocacy campaigns
+          that promote civic awareness, social responsibility,
+          meaningful participation, and public engagement.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Community Outreach and Extension</h4>
+    <div class="team-grid">
+      <div class="team-card searchable">
+        <img src="officers/comm-community-outreach-extension.png" alt="Princess Raiza Yusop Usop">
+        <h3>Princess Raiza Yusop Usop</h3>
+        <div class="position">Committee Member</div>
+        <p>
+          Helps coordinate community outreach and extension initiatives
+          that encourage volunteerism, collaboration, and meaningful
+          service in response to community needs.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="office-heading">Committee on Civic Education and Engagement</h4>
+    <div class="team-grid">
+      <div class="team-card searchable vacant-card">
+        <h3>Committee on Civic Education and Engagement</h3>
+        <div class="vacant-label">VACANT</div>
+        <p>
+          Promotes civic knowledge, public awareness, and responsible
+          participation through educational activities and initiatives
+          related to citizenship and community involvement.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-title">INDEPENDENT ETHICS OFFICE</h2>
+  <p class="section-description">
+    The Independent Ethics Office promotes integrity, accountability,
+    ethical conduct, and fairness within the organization.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-card searchable">
+      <img src="officers/chief-ethics-officer.png" alt="Chief Ethics Officer">
+      <h3>John Carlo Deligero</h3>
+      <div class="position">Chief Ethics Officer</div>
+      <p>
+        Heads the Independent Ethics Office and oversees the promotion
+        and observance of ethical standards. The Chief Ethics Officer
+        supports fairness, integrity, accountability, and the proper
+        handling of ethical concerns within YICA.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Deputy Ethics Officer</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Assists the Chief Ethics Officer in carrying out the functions
+        of the Independent Ethics Office and supports the monitoring
+        and promotion of ethical standards.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Ethics Committee Member</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Participates in ethics-related initiatives and supports the
+        review and proper handling of matters within the authority
+        of the Independent Ethics Office.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Ethics Committee Member</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Helps promote ethical awareness, organizational integrity,
+        and the consistent observance of established standards
+        of conduct.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Ethics Committee Member</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Supports the work of the Independent Ethics Office in
+        strengthening accountability, fairness, and responsible
+        conduct throughout the organization.
+      </p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">YICA SENATE</h2>
+  <p class="section-description">
+    The YICA Senate serves as the organization's legislative and
+    deliberative body, providing a forum for representation,
+    discussion, and organizational policy-making.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senate President</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Presides over Senate sessions, leads deliberations, and
+        ensures the orderly conduct of legislative proceedings
+        in accordance with applicable organizational rules.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senate President Pro Tempore</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Assists the Senate President and performs the presiding
+        responsibilities when the Senate President is unavailable
+        or unable to discharge the duties of the office.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senate Majority Leader</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Leads and coordinates members of the majority in the Senate
+        and assists in organizing legislative priorities and
+        deliberative activities.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senate Minority Leader</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents and coordinates the minority in the Senate,
+        contributes alternative perspectives, and participates
+        in legislative discussions and deliberations.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senator</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents organizational interests in the Senate,
+        participates in deliberations, and contributes to
+        the development and consideration of organizational policies.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senator</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents organizational interests in the Senate,
+        participates in deliberations, and contributes to
+        the development and consideration of organizational policies.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senator</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents organizational interests in the Senate,
+        participates in deliberations, and contributes to
+        the development and consideration of organizational policies.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senator</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents organizational interests in the Senate,
+        participates in deliberations, and contributes to
+        the development and consideration of organizational policies.
+      </p>
+    </div>
+
+    <div class="team-card searchable vacant-card">
+      <h3>Senator</h3>
+      <div class="vacant-label">VACANT</div>
+      <p>
+        Represents organizational interests in the Senate,
+        participates in deliberations, and contributes to
+        the development and consideration of organizational policies.
+      </p>
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <h3>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</h3>
+  <p>THINK. ENGAGE. ADVOCATE.</p>
+  <p>Building an intellectually empowered and civically engaged youth.</p>
+  <p>&copy; 2026 Young Intellectuals and Civic Advocates. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchTeam() {
+  const input = document.getElementById("teamSearch");
+  const query = input.value.toLowerCase().trim();
+  const cards = document.querySelectorAll(".searchable");
+
+  cards.forEach(card => {
+    const content = card.innerText.toLowerCase();
+    card.classList.toggle("hidden", !content.includes(query));
+  });
+
+  document.querySelectorAll(".committee-block").forEach(block => {
+    const visibleCards = block.querySelectorAll(".searchable:not(.hidden)");
+    block.classList.toggle("hidden", query !== "" && visibleCards.length === 0);
+  });
+}
+
+document.getElementById("teamSearch").addEventListener("keyup", function(event) {
+  if (event.key === "Enter") {
+    searchTeam();
+  }
+});
+
+document.getElementById("teamSearch").addEventListener("input", function() {
+  if (this.value.trim() === "") {
+    searchTeam();
+    document.querySelectorAll(".committee-block").forEach(block => {
+      block.classList.remove("hidden");
+    });
+  }
+});
+</script>
+
+</body>
+</html>
