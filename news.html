@@ -1,1 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Read the latest news, literary articles, publications, and official updates from Young Intellectuals and Civic Advocates.">
+<title>News and Publications | YICA</title>
 
+<style>
+:root {
+  --maroon: #701f35;
+  --navy: #172b4d;
+  --gold: #b69a58;
+  --cream: #faf8f2;
+  --text: #333333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Century Gothic", Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream) url("Background.png") center center / cover fixed;
+}
+
+header {
+  background: rgba(250,248,242,0.96);
+  padding: 18px 6%;
+  border-bottom: 3px solid var(--gold);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.org-name {
+  color: var(--maroon);
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.tagline {
+  color: var(--navy);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+nav {
+  background: var(--maroon);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 12px 3%;
+  gap: 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 9px 11px;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.search-area {
+  text-align: right;
+  padding: 15px 6% 0;
+}
+
+.search-area input {
+  padding: 10px;
+  width: 230px;
+  max-width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 35px 6%;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.page-heading h1 {
+  color: var(--maroon);
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.page-heading p {
+  color: var(--navy);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.gold-line {
+  width: 90px;
+  height: 3px;
+  background: var(--gold);
+  margin: 15px auto;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+}
+
+.article-card {
+  display: block;
+  background: rgba(255,255,255,0.96);
+  border: 1px solid #e5dfd2;
+  border-radius: 9px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.article-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background: #eee;
+}
+
+.article-info {
+  padding: 20px;
+}
+
+.category {
+  display: inline-block;
+  color: var(--maroon);
+  background: #f1e8e8;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.article-info h2 {
+  color: var(--navy);
+  font-size: 19px;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.article-meta {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--maroon);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px 6%;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+footer strong {
+  color: #e1c77f;
+}
+
+@media(max-width:600px) {
+  .org-name {
+    font-size: 17px;
+  }
+
+  .page-heading h1 {
+    font-size: 26px;
+  }
+
+  .article-card img {
+    height: 200px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <img src="22221.png" alt="YICA Logo" class="logo">
+    <div>
+      <p class="org-name">YOUNG INTELLECTUALS AND CIVIC ADVOCATES</p>
+      <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">HOME</a>
+  <a href="about.html">ABOUT US</a>
+  <a href="team.html">MEET THE TEAM</a>
+  <a href="news.html" class="active">NEWS & PUBLICATIONS</a>
+  <a href="programs.html">PROGRAMS</a>
+  <a href="events.html">EVENTS</a>
+  <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+  <a href="advocacy.html">ADVOCACY</a>
+  <a href="gallery.html">GALLERY</a>
+  <a href="membership.html">MEMBERSHIP</a>
+  <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="search-area">
+  <input type="text" id="searchInput" placeholder="Search articles..." onkeyup="searchArticles()">
+</div>
+
+<main>
+
+  <div class="page-heading">
+    <h1>NEWS AND PUBLICATIONS</h1>
+    <div class="gold-line"></div>
+    <p>
+      Discover the latest organizational updates, literary works,
+      civic perspectives, and publications of Young Intellectuals
+      and Civic Advocates.
+    </p>
+  </div>
+
+  <section class="article-grid" id="articleGrid">
+
+    <!-- RIZAL DAY ARTICLE -->
+    <a href="articles/rizal-day-2026.html"
+       class="article-card"
+       data-search="buhay ang diwa ni rizal mar eiler barquin rizal day december 30 2026">
+
+      <img src="articles/rizal-day-illustration.png"
+           alt="Illustration for Buhay ang Diwa ni Rizal">
+
+      <div class="article-info">
+        <span class="category">CIVIC AWARENESS</span>
+
+        <h2>Buhay ang Diwa ni Rizal</h2>
+
+        <div class="article-meta">
+          <strong>Author:</strong> Mar Eiler Barquin<br>
+          <strong>Published:</strong> December 30, 2026
+        </div>
+
+        <span class="read-more">READ ARTICLE →</span>
+      </div>
+    </a>
+
+    <!-- BAGONG PAHINA ARTICLE -->
+    <a href="articles/bagong-pahina-2026.html"
+       class="article-card"
+       data-search="bagong pahina aj lhux ortencio literary article december 28 2026">
+
+      <img src="articles/bagong-pahina-illustration.png"
+           alt="Illustration for Bagong Pahina">
+
+      <div class="article-info">
+        <span class="category">LITERARY ARTICLE</span>
+
+        <h2>BAGONG PAHINA</h2>
+
+        <div class="article-meta">
+          <strong>Author:</strong> AJ Lhux Ortencio<br>
+          <strong>Published:</strong> December 28, 2026
+        </div>
+
+        <span class="read-more">READ ARTICLE →</span>
+      </div>
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong><br>
+  THINK. ENGAGE. ADVOCATE.<br><br>
+  © 2026 YICA. All Rights Reserved.
+</footer>
+
+<script>
+function searchArticles() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const cards = document.querySelectorAll(".article-card");
+
+  cards.forEach(card => {
+    const text = card.innerText.toLowerCase();
+    const keywords = card.getAttribute("data-search").toLowerCase();
+
+    card.style.display =
+      text.includes(input) || keywords.includes(input) ? "block" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
