@@ -1,1 +1,513 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore the YICA Knowledge Hub, a digital space for educational resources, research, civic education, and intellectual development.">
+<title>YICA Knowledge Hub | Young Intellectuals and Civic Advocates</title>
+
+<style>
+:root {
+    --maroon: #701f35;
+    --navy: #172c4d;
+    --gold: #b99a55;
+    --cream: #faf8f2;
+    --white: #ffffff;
+    --text: #292929;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+    background-color: var(--cream);
+    background-image: url("Background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: rgba(255,255,255,0.96);
+    text-align: center;
+    padding: 25px 5% 15px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.org-name {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--maroon);
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--navy);
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    max-height: 340px;
+    object-fit: cover;
+    object-position: center;
+}
+
+nav {
+    background: var(--maroon);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 8px;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.search-area {
+    background: var(--navy);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.search-area input {
+    width: min(550px, 75%);
+    padding: 13px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-area button {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.search-area button:hover {
+    background: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    background: rgba(255,255,255,0.96);
+    border-left: 7px solid var(--maroon);
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.page-heading h1 {
+    color: var(--maroon);
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    font-size: 17px;
+    color: var(--navy);
+}
+
+.intro {
+    background: rgba(255,255,255,0.97);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #e7dfcf;
+    border-radius: 8px;
+}
+
+.intro h2 {
+    color: var(--navy);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+.status {
+    background: #f5f0e5;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.status h2 {
+    color: var(--maroon);
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.status p {
+    font-size: 16px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-title {
+    color: var(--maroon);
+    font-size: 26px;
+    margin: 35px 0 18px;
+    font-weight: 900;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.resource-card {
+    background: rgba(255,255,255,0.97);
+    padding: 25px;
+    border-top: 5px solid var(--gold);
+    border-radius: 7px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.resource-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.resource-card p {
+    font-size: 15px;
+    text-align: justify;
+}
+
+.resource-number {
+    display: inline-block;
+    background: var(--maroon);
+    color: white;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.closing {
+    margin-top: 30px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid var(--gold);
+}
+
+.closing h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.closing p {
+    font-size: 15px;
+}
+
+footer {
+    background: var(--maroon);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer strong {
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .org-name {
+        font-size: 21px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .banner {
+        max-height: 190px;
+    }
+
+    nav {
+        padding: 8px 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .search-area input {
+        width: 70%;
+        font-size: 13px;
+    }
+
+    .search-area button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    main {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .page-heading p,
+    .intro p,
+    .status p {
+        font-size: 15px;
+    }
+
+    .intro h2,
+    .status h2,
+    .section-title {
+        font-size: 22px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-card h3 {
+        font-size: 19px;
+    }
+
+    .resource-card p {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="22221.png" alt="YICA Official Logo" class="logo">
+    <div class="org-name">YOUNG INTELLECTUALS AND CIVIC ADVOCATES</div>
+    <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+</header>
+
+<img src="20261219_232113_0000.png" alt="YICA Official Banner" class="banner">
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="team.html">MEET THE TEAM</a>
+    <a href="news.html">NEWS</a>
+    <a href="programs.html">PROGRAMS</a>
+    <a href="events.html">EVENTS</a>
+    <a href="knowledge-hub.html" class="active">KNOWLEDGE HUB</a>
+    <a href="advocacy.html">ADVOCACY</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="search-area">
+    <input type="text" id="searchInput" placeholder="Search the YICA Knowledge Hub...">
+    <button onclick="searchContent()">SEARCH</button>
+</div>
+
+<main>
+
+    <section class="page-heading">
+        <h1>YICA KNOWLEDGE HUB</h1>
+        <p>A Space for Learning, Research, and Civic Awareness</p>
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to the YICA Knowledge Hub</h2>
+        <p>
+            The YICA Knowledge Hub is envisioned as a digital learning and
+            information space that supports intellectual development,
+            academic engagement, research, and civic awareness. It aims to
+            provide accessible educational materials and references that
+            encourage young individuals to become informed, critical, and
+            socially responsible members of society.
+        </p>
+    </section>
+
+    <section class="status">
+        <h2>Our Knowledge Hub Is Under Development</h2>
+        <p>
+            The YICA Knowledge Hub is currently being developed. Our
+            organization is preparing educational resources, research
+            materials, civic education references, and other informative
+            publications for future release. Available materials will be
+            published here as the collection grows.
+        </p>
+    </section>
+
+    <h2 class="section-title">Explore Our Resource Categories</h2>
+
+    <section class="resource-grid" id="resourceGrid">
+
+        <article class="resource-card">
+            <span class="resource-number">01</span>
+            <h3>Educational Resources</h3>
+            <p>
+                Learning materials and references covering politics,
+                governance, society, leadership, public affairs, and other
+                relevant academic subjects.
+            </p>
+        </article>
+
+        <article class="resource-card">
+            <span class="resource-number">02</span>
+            <h3>Research and Academic Papers</h3>
+            <p>
+                Research outputs, academic papers, policy studies, and
+                scholarly publications that promote inquiry, evidence-based
+                discussions, and intellectual development.
+            </p>
+        </article>
+
+        <article class="resource-card">
+            <span class="resource-number">03</span>
+            <h3>Civic Education Materials</h3>
+            <p>
+                Informative resources on citizenship, democracy, human
+                rights, civic responsibilities, public institutions, and
+                meaningful participation in society.
+            </p>
+        </article>
+
+        <article class="resource-card">
+            <span class="resource-number">04</span>
+            <h3>Downloadable Resources</h3>
+            <p>
+                Future collections of downloadable learning materials,
+                guides, reference documents, modules, and other useful
+                educational resources.
+            </p>
+        </article>
+
+        <article class="resource-card">
+            <span class="resource-number">05</span>
+            <h3>Infographics and Information Materials</h3>
+            <p>
+                Visual learning materials and informative publications
+                designed to communicate relevant concepts, issues, and
+                information in an accessible manner.
+            </p>
+        </article>
+
+        <article class="resource-card">
+            <span class="resource-number">06</span>
+            <h3>Knowledge and Learning References</h3>
+            <p>
+                Curated references and learning materials that encourage
+                independent learning, critical thinking, informed
+                discussions, and continuous intellectual growth.
+            </p>
+        </article>
+
+    </section>
+
+    <section class="closing">
+        <h2>Knowledge Creates Opportunities for Change.</h2>
+        <p>
+            Through learning, research, and civic awareness, we encourage
+            young individuals to think critically, engage meaningfully,
+            and advocate responsibly.
+        </p>
+        <br>
+        <strong>THINK. ENGAGE. ADVOCATE.</strong>
+    </section>
+
+</main>
+
+<footer>
+    <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+    <p>THINK. ENGAGE. ADVOCATE.</p>
+    <p>© 2026 YICA. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchContent() {
+    const input = document.getElementById("searchInput");
+    const query = input.value.toLowerCase().trim();
+    const cards = document.querySelectorAll(".resource-card");
+
+    cards.forEach(card => {
+        const content = card.innerText.toLowerCase();
+        card.style.display = content.includes(query) ? "block" : "none";
+    });
+
+    if (query === "") {
+        cards.forEach(card => card.style.display = "block");
+    }
+}
+
+document.getElementById("searchInput").addEventListener("keyup", function(event) {
+    if (event.key === "Enter") {
+        searchContent();
+    }
+});
+</script>
+
+</body>
+</html>
+
