@@ -1,1 +1,544 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore the official media gallery of Young Intellectuals and Civic Advocates, featuring organizational photographs, creative materials, and visual highlights.">
+<title>Media Gallery | YICA</title>
+
+<style>
+:root {
+    --maroon: #701f35;
+    --navy: #172c4d;
+    --gold: #b99a55;
+    --cream: #faf8f2;
+    --white: #ffffff;
+    --text: #292929;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Century Gothic", CenturyGothic, Arial, sans-serif;
+    background-color: var(--cream);
+    background-image: url("Background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: rgba(255,255,255,0.96);
+    text-align: center;
+    padding: 25px 5% 15px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.org-name {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--maroon);
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--navy);
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    max-height: 340px;
+    object-fit: cover;
+    object-position: center;
+}
+
+nav {
+    background: var(--maroon);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 8px;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.search-area {
+    background: var(--navy);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.search-area input {
+    width: min(550px, 75%);
+    padding: 13px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-area button {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.search-area button:hover {
+    background: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    background: rgba(255,255,255,0.96);
+    border-left: 7px solid var(--maroon);
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.page-heading h1 {
+    color: var(--maroon);
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    font-size: 17px;
+    color: var(--navy);
+}
+
+.intro {
+    background: rgba(255,255,255,0.97);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #e7dfcf;
+    border-radius: 8px;
+}
+
+.intro h2 {
+    color: var(--navy);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+.status {
+    background: #f5f0e5;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.status h2 {
+    color: var(--maroon);
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.status p {
+    font-size: 16px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-title {
+    color: var(--maroon);
+    font-size: 26px;
+    margin: 35px 0 18px;
+    font-weight: 900;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.gallery-card {
+    background: rgba(255,255,255,0.97);
+    border-radius: 7px;
+    overflow: hidden;
+    border: 1px solid #e7dfcf;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.gallery-placeholder {
+    min-height: 155px;
+    background: #eee8dc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: var(--maroon);
+    font-size: 38px;
+    font-weight: bold;
+    border-bottom: 4px solid var(--gold);
+}
+
+.gallery-content {
+    padding: 22px;
+}
+
+.gallery-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.gallery-content p {
+    font-size: 15px;
+    text-align: justify;
+}
+
+.gallery-content .label {
+    display: inline-block;
+    color: var(--maroon);
+    font-weight: bold;
+    font-size: 12px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.closing {
+    margin-top: 30px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid var(--gold);
+}
+
+.closing h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.closing p {
+    font-size: 15px;
+}
+
+footer {
+    background: var(--maroon);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer strong {
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .org-name {
+        font-size: 21px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .banner {
+        max-height: 190px;
+    }
+
+    nav {
+        padding: 8px 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .search-area input {
+        width: 70%;
+        font-size: 13px;
+    }
+
+    .search-area button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    main {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .page-heading p,
+    .intro p,
+    .status p {
+        font-size: 15px;
+    }
+
+    .intro h2,
+    .status h2,
+    .section-title {
+        font-size: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-content h3 {
+        font-size: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="22221.png" alt="YICA Official Logo" class="logo">
+    <div class="org-name">YOUNG INTELLECTUALS AND CIVIC ADVOCATES</div>
+    <div class="tagline">THINK. ENGAGE. ADVOCATE.</div>
+</header>
+
+<img src="20261219_232113_0000.png" alt="YICA Official Banner" class="banner">
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="team.html">MEET THE TEAM</a>
+    <a href="news.html">NEWS</a>
+    <a href="programs.html">PROGRAMS</a>
+    <a href="events.html">EVENTS</a>
+    <a href="knowledge-hub.html">KNOWLEDGE HUB</a>
+    <a href="advocacy.html">ADVOCACY</a>
+    <a href="gallery.html" class="active">GALLERY</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="search-area">
+    <input type="text" id="searchInput" placeholder="Search the YICA Media Gallery...">
+    <button onclick="searchContent()">SEARCH</button>
+</div>
+
+<main>
+
+    <section class="page-heading">
+        <h1>YICA MEDIA GALLERY</h1>
+        <p>Capturing Moments. Documenting Initiatives. Sharing Our Story.</p>
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to Our Media Gallery</h2>
+        <p>
+            The YICA Media Gallery is a dedicated space for presenting
+            photographs, videos, creative materials, and other visual
+            documentation related to the organization's activities,
+            initiatives, publications, and milestones. It aims to preserve
+            and share the experiences and developments of Young
+            Intellectuals and Civic Advocates as the organization grows.
+        </p>
+    </section>
+
+    <section class="status">
+        <h2>Our Media Gallery Is Growing</h2>
+        <p>
+            This gallery is currently being prepared. Photographs,
+            videos, creative materials, and visual highlights will be
+            added as YICA conducts its activities and develops its
+            organizational initiatives. Please visit this page again
+            for future updates and documentation.
+        </p>
+    </section>
+
+    <h2 class="section-title">Gallery Categories</h2>
+
+    <section class="gallery-grid" id="galleryGrid">
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">01</div>
+            <div class="gallery-content">
+                <span class="label">Organizational</span>
+                <h3>Organizational Activities</h3>
+                <p>
+                    Photographs and visual documentation of official
+                    YICA activities, meetings, engagements, and
+                    organizational milestones.
+                </p>
+            </div>
+        </article>
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">02</div>
+            <div class="gallery-content">
+                <span class="label">People</span>
+                <h3>Officers and Members</h3>
+                <p>
+                    Official organizational photographs and selected
+                    visual features introducing YICA officers and
+                    members.
+                </p>
+            </div>
+        </article>
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">03</div>
+            <div class="gallery-content">
+                <span class="label">Creatives</span>
+                <h3>Publications and Creative Materials</h3>
+                <p>
+                    Posters, publication layouts, infographics,
+                    digital graphics, and other creative outputs
+                    produced for YICA.
+                </p>
+            </div>
+        </article>
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">04</div>
+            <div class="gallery-content">
+                <span class="label">Advocacy</span>
+                <h3>Advocacy Materials</h3>
+                <p>
+                    Visual materials, campaign graphics, awareness
+                    publications, and information resources connected
+                    to YICA advocacy priorities.
+                </p>
+            </div>
+        </article>
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">05</div>
+            <div class="gallery-content">
+                <span class="label">Video</span>
+                <h3>Video Highlights</h3>
+                <p>
+                    Selected video presentations, recorded discussions,
+                    activity highlights, and other audiovisual
+                    materials from YICA.
+                </p>
+            </div>
+        </article>
+
+        <article class="gallery-card">
+            <div class="gallery-placeholder">06</div>
+            <div class="gallery-content">
+                <span class="label">Special Features</span>
+                <h3>Highlights and Special Features</h3>
+                <p>
+                    Selected moments, notable organizational
+                    developments, and special visual features
+                    documenting the continuing journey of YICA.
+                </p>
+            </div>
+        </article>
+
+    </section>
+
+    <section class="closing">
+        <h2>Every Initiative Has a Story Worth Sharing.</h2>
+        <p>
+            Through every photograph, publication, and documented
+            experience, we continue to tell the story of a generation
+            committed to learning, engagement, and advocacy.
+        </p>
+        <br>
+        <strong>THINK. ENGAGE. ADVOCATE.</strong>
+    </section>
+
+</main>
+
+<footer>
+    <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong>
+    <p>THINK. ENGAGE. ADVOCATE.</p>
+    <p>© 2026 YICA. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchContent() {
+    const input = document.getElementById("searchInput");
+    const query = input.value.toLowerCase().trim();
+    const cards = document.querySelectorAll(".gallery-card");
+
+    cards.forEach(card => {
+        const content = card.innerText.toLowerCase();
+        card.style.display = content.includes(query) ? "block" : "none";
+    });
+
+    if (query === "") {
+        cards.forEach(card => card.style.display = "block");
+    }
+}
+
+document.getElementById("searchInput").addEventListener("keyup", function(event) {
+    if (event.key === "Enter") {
+        searchContent();
+    }
+});
+</script>
+
+</body>
+</html>
+
