@@ -31,7 +31,12 @@ html {
 
 body {
   font-family: "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
-  background: var(--cream);
+  background-color: var(--cream);
+  background-image: url("Background.png");
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: var(--text);
   line-height: 1.7;
 }
@@ -40,6 +45,8 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+/* HEADER */
 
 header {
   background: var(--white);
@@ -54,14 +61,15 @@ header {
   margin: auto;
   padding: 15px 25px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  gap: 15px;
 }
 
 .brand {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
 }
 
@@ -76,6 +84,7 @@ header {
   font-size: 17px;
   font-weight: 900;
   line-height: 1.3;
+  letter-spacing: .3px;
 }
 
 .brand-name small {
@@ -83,26 +92,72 @@ header {
   color: var(--navy);
   font-size: 10px;
   letter-spacing: 2px;
-  font-weight: bold;
+  font-weight: 900;
 }
 
 nav {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 17px;
+  gap: 15px;
 }
 
 nav a {
   color: var(--navy);
   font-size: 12px;
-  font-weight: bold;
-  transition: 0.2s;
+  font-weight: 900;
+  transition: .2s;
 }
 
 nav a:hover {
   color: var(--maroon);
 }
+
+/* SEARCH BAR */
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  gap: 8px;
+}
+
+.search-box input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid #c9c4ba;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 13px;
+  background: #fff;
+}
+
+.search-box button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 0 20px;
+  font-family: inherit;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: var(--maroon);
+}
+
+#search-message {
+  text-align: center;
+  color: var(--maroon);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* HERO AND BANNER */
 
 .hero {
   max-width: 1250px;
@@ -127,7 +182,7 @@ nav a:hover {
 
 .hero-content .eyebrow {
   font-size: 12px;
-  font-weight: bold;
+  font-weight: 900;
   letter-spacing: 3px;
   color: #e5d4a8;
   margin-bottom: 12px;
@@ -154,6 +209,8 @@ nav a:hover {
   font-size: 14px;
 }
 
+/* GENERAL SECTIONS */
+
 .section {
   max-width: 1100px;
   margin: auto;
@@ -169,7 +226,7 @@ nav a:hover {
   color: var(--gold);
   font-size: 11px;
   letter-spacing: 3px;
-  font-weight: bold;
+  font-weight: 900;
   text-transform: uppercase;
 }
 
@@ -194,6 +251,8 @@ nav a:hover {
   font-size: 15px;
 }
 
+/* CARDS */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -202,10 +261,10 @@ nav a:hover {
 }
 
 .card {
-  background: var(--white);
+  background: rgba(255,255,255,.94);
   padding: 28px;
   border-top: 4px solid var(--maroon);
-  box-shadow: 0 3px 14px rgba(0,0,0,0.05);
+  box-shadow: 0 3px 14px rgba(0,0,0,.05);
 }
 
 .card h3 {
@@ -218,6 +277,8 @@ nav a:hover {
 .card p {
   font-size: 14px;
 }
+
+/* OBJECTIVES */
 
 .objectives {
   background: var(--navy);
@@ -242,6 +303,8 @@ nav a:hover {
   font-size: 14px;
 }
 
+/* CORE VALUES */
+
 .values-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -250,17 +313,19 @@ nav a:hover {
 }
 
 .value {
-  background: var(--white);
+  background: rgba(255,255,255,.94);
   padding: 20px 12px;
   border-bottom: 3px solid var(--gold);
   text-align: center;
   font-size: 13px;
-  font-weight: bold;
+  font-weight: 900;
   color: var(--navy);
 }
 
+/* ANNOUNCEMENTS */
+
 .announcements {
-  background: #f0ece4;
+  background: rgba(240,236,228,.94);
   padding: 45px 25px;
 }
 
@@ -286,6 +351,8 @@ nav a:hover {
   color: var(--muted);
   font-size: 13px;
 }
+
+/* MEMBERSHIP INVITATION */
 
 .join-section {
   background: var(--maroon);
@@ -318,6 +385,8 @@ nav a:hover {
 .join-button:hover {
   background: var(--white);
 }
+
+/* FOOTER */
 
 footer {
   background: var(--dark-maroon);
@@ -353,44 +422,18 @@ footer p {
   font-size: 12px;
   margin: 0 8px;
   color: #e7d4a5;
-  font-weight: bold;
+  font-weight: 900;
 }
 
-.search-box {
-  display: flex;
-  justify-content: center;
-  margin: 20px auto 0;
-  max-width: 500px;
-  gap: 8px;
-}
-
-.search-box input {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #ddd;
-  font-family: inherit;
-  font-size: 13px;
-}
-
-.search-box button {
-  background: var(--navy);
-  color: white;
-  border: none;
-  padding: 0 18px;
-  font-family: inherit;
-  font-weight: bold;
-  cursor: pointer;
-}
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 850px) {
   .header-container {
-    flex-direction: column;
-    text-align: center;
+    padding: 14px 15px;
   }
 
   nav {
-    justify-content: center;
-    gap: 12px;
+    gap: 11px;
   }
 
   nav a {
@@ -403,12 +446,22 @@ footer p {
 }
 
 @media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+    background-position: center top;
+    background-size: auto 100vh;
+  }
+
   .cards {
     grid-template-columns: 1fr;
   }
 
   .hero-content {
     padding: 35px 18px;
+  }
+
+  .hero {
+    padding: 0 15px;
   }
 
   .section {
@@ -419,8 +472,17 @@ footer p {
     font-size: 15px;
   }
 
+  .brand img {
+    width: 50px;
+    height: 50px;
+  }
+
   .values-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-box button {
+    padding: 0 14px;
   }
 }
 </style>
@@ -453,6 +515,18 @@ footer p {
       <a href="membership.html">JOIN YICA</a>
       <a href="contact.html">CONTACT</a>
     </nav>
+
+    <form class="search-box" id="search-form">
+      <input
+        type="search"
+        id="site-search"
+        placeholder="Search the YICA website..."
+        aria-label="Search the YICA website"
+      >
+      <button type="submit">SEARCH</button>
+    </form>
+
+    <div id="search-message" aria-live="polite"></div>
 
   </div>
 </header>
@@ -619,22 +693,34 @@ footer p {
 
       <div class="card">
         <h3>NEWS AND PUBLICATIONS</h3>
-        <p>Read organizational news, announcements, articles, editorials, and publications.</p>
+        <p>
+          Read organizational news, announcements, articles, editorials,
+          and publications.
+        </p>
       </div>
 
       <div class="card">
         <h3>PROGRAMS AND ACTIVITIES</h3>
-        <p>Discover YICA initiatives, projects, educational activities, and community programs.</p>
+        <p>
+          Discover YICA initiatives, projects, educational activities,
+          and community programs.
+        </p>
       </div>
 
       <div class="card">
         <h3>YICA KNOWLEDGE HUB</h3>
-        <p>Explore educational resources, research materials, and civic education content.</p>
+        <p>
+          Explore educational resources, research materials,
+          and civic education content.
+        </p>
       </div>
 
       <div class="card">
         <h3>ADVOCACY CORNER</h3>
-        <p>Learn about campaigns, social concerns, civic engagement, and advocacy initiatives.</p>
+        <p>
+          Learn about campaigns, social concerns, civic engagement,
+          and advocacy initiatives.
+        </p>
       </div>
 
     </div>
@@ -642,12 +728,18 @@ footer p {
   </section>
 
   <section class="join-section">
+
     <h2>BE PART OF YICA</h2>
+
     <p>
       Join a community that values knowledge, civic participation,
       collaboration, and meaningful social contribution.
     </p>
-    <a href="membership.html" class="join-button">EXPLORE MEMBERSHIP</a>
+
+    <a href="membership.html" class="join-button">
+      EXPLORE MEMBERSHIP
+    </a>
+
   </section>
 
 </main>
@@ -677,6 +769,54 @@ footer p {
   </p>
 
 </footer>
+
+<script>
+document.getElementById("search-form").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const input = document.getElementById("site-search");
+  const message = document.getElementById("search-message");
+  const query = input.value.trim().toLowerCase();
+
+  if (!query) {
+    message.textContent = "Please enter a search term.";
+    return;
+  }
+
+  const sections = document.querySelectorAll("main section, footer");
+  let found = false;
+
+  for (const section of sections) {
+    if (section.innerText.toLowerCase().includes(query)) {
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+
+      message.textContent = "Search result found.";
+      found = true;
+      break;
+    }
+  }
+
+  if (!found) {
+    const links = document.querySelectorAll("nav a");
+
+    for (const link of links) {
+      if (link.innerText.toLowerCase().includes(query)) {
+        message.textContent = "Opening " + link.innerText + "...";
+        window.location.href = link.href;
+        found = true;
+        break;
+      }
+    }
+  }
+
+  if (!found) {
+    message.textContent = "No matching content found on this page.";
+  }
+});
+</script>
 
 </body>
 </html>
