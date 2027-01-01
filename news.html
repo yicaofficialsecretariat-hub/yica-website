@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -210,6 +211,10 @@ footer strong {
 }
 
 @media(max-width:600px) {
+  body {
+    background-attachment: scroll;
+  }
+
   .org-name {
     font-size: 17px;
   }
@@ -252,7 +257,9 @@ footer strong {
 </nav>
 
 <div class="search-area">
-  <input type="text" id="searchInput" placeholder="Search articles..." onkeyup="searchArticles()">
+  <input type="text" id="searchInput"
+         placeholder="Search articles..."
+         onkeyup="searchArticles()">
 </div>
 
 <main>
@@ -269,29 +276,64 @@ footer strong {
 
   <section class="article-grid" id="articleGrid">
 
+    <!-- NEW YEAR 2027 ARTICLE -->
+
+    <a href="articles/new-year-2027.html"
+       class="article-card"
+       data-search="a year of growth a new beginning new year 2027 mar eiler barquin john andrei soriano">
+
+      <img src="articles/newyear.jpg"
+           alt="YICA New Year 2027 illustration">
+
+      <div class="article-info">
+
+        <span class="category">NEW YEAR MESSAGE</span>
+
+        <h2>A Year of Growth, A New Beginning</h2>
+
+        <div class="article-meta">
+          <strong>Author:</strong> Mar Eiler Barquin<br>
+          <strong>Position:</strong> VP for Academic Research and Publications<br>
+          <strong>Published:</strong> December 31, 2026<br>
+          <strong>Illustrator:</strong> John Andrei Soriano<br>
+          <strong>Affiliation:</strong> Committee on Graphics and Multimedia
+        </div>
+
+        <span class="read-more">READ ARTICLE →</span>
+
+      </div>
+    </a>
+
+
     <!-- RIZAL DAY ARTICLE -->
+
     <a href="articles/rizal-day-2026.html"
        class="article-card"
-       data-search="buhay ang diwa ni rizal mar eiler barquin rizal day december 30 2026">
+       data-search="buhay ang diwa ni rizal mar eiler barquin rizal day december 30 2026 john andrei soriano">
 
       <img src="articles/rizal-day-illustration.png"
            alt="Illustration for Buhay ang Diwa ni Rizal">
 
       <div class="article-info">
+
         <span class="category">CIVIC AWARENESS</span>
 
         <h2>Buhay ang Diwa ni Rizal</h2>
 
         <div class="article-meta">
           <strong>Author:</strong> Mar Eiler Barquin<br>
-          <strong>Published:</strong> December 30, 2026
+          <strong>Published:</strong> December 30, 2026<br>
+          <strong>Illustrator:</strong> John Andrei Soriano
         </div>
 
         <span class="read-more">READ ARTICLE →</span>
+
       </div>
     </a>
 
+
     <!-- BAGONG PAHINA ARTICLE -->
+
     <a href="articles/bagong-pahina-2026.html"
        class="article-card"
        data-search="bagong pahina aj lhux ortencio literary article december 28 2026">
@@ -300,6 +342,7 @@ footer strong {
            alt="Illustration for Bagong Pahina">
 
       <div class="article-info">
+
         <span class="category">LITERARY ARTICLE</span>
 
         <h2>BAGONG PAHINA</h2>
@@ -310,6 +353,7 @@ footer strong {
         </div>
 
         <span class="read-more">READ ARTICLE →</span>
+
       </div>
     </a>
 
@@ -320,7 +364,7 @@ footer strong {
 <footer>
   <strong>YOUNG INTELLECTUALS AND CIVIC ADVOCATES</strong><br>
   THINK. ENGAGE. ADVOCATE.<br><br>
-  © 2026 YICA. All Rights Reserved.
+  © 2027 YICA. All Rights Reserved.
 </footer>
 
 <script>
