@@ -212,7 +212,7 @@ nav a:hover {
   line-height: 1.85;
 }
 
-/* FEATURED ARTICLE */
+/* FEATURED ARTICLES */
 
 .featured-article-section {
   max-width: 1100px;
@@ -246,6 +246,12 @@ nav a:hover {
   height: 3px;
   background: var(--gold);
   margin: 15px auto;
+}
+
+.featured-articles-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
 }
 
 .featured-article-card {
@@ -930,7 +936,7 @@ footer p {
 
   </section>
 
-  <!-- FEATURED ARTICLE -->
+  <!-- FEATURED ARTICLES -->
 
   <section class="featured-article-section">
 
@@ -940,42 +946,87 @@ footer p {
       <div class="line"></div>
     </div>
 
-    <a
-      href="articles/new-year-2027.html"
-      class="featured-article-card"
-      aria-label="Read the full article: A Year of Growth, A New Beginning"
-    >
+    <div class="featured-articles-list">
 
-      <img
-        class="featured-article-image"
-        src="articles/newyear.jpg"
-        alt="YICA New Year 2027 publication illustration"
+      <!-- NEW YEAR 2027 -->
+
+      <a
+        href="articles/new-year-2027.html"
+        class="featured-article-card"
+        aria-label="Read the full article: A Year of Growth, A New Beginning"
       >
 
-      <div class="featured-article-content">
+        <img
+          class="featured-article-image"
+          src="articles/newyear.jpg"
+          alt="YICA New Year 2027 publication illustration"
+        >
 
-        <div class="featured-label">FEATURED PUBLICATION</div>
+        <div class="featured-article-content">
 
-        <h3>A Year of Growth, A New Beginning</h3>
+          <div class="featured-label">LATEST PUBLICATION</div>
 
-        <div class="featured-article-meta">
-          By Mar Eiler Barquin<br>
-          VP for Academic Research and Publications<br>
-          December 31, 2026
+          <h3>A Year of Growth, A New Beginning</h3>
+
+          <div class="featured-article-meta">
+            By Mar Eiler Barquin<br>
+            VP for Academic Research and Publications<br>
+            December 31, 2026
+          </div>
+
+          <div class="featured-article-credit">
+            Illustration and Layout Artist: John Andrei Soriano<br>
+            Committee on Graphics and Multimedia
+          </div>
+
+          <span class="featured-read-more">
+            READ FULL ARTICLE →
+          </span>
+
         </div>
 
-        <div class="featured-article-credit">
-          Illustration and Layout Artist: John Andrei Soriano<br>
-          Committee on Graphics and Multimedia
+      </a>
+
+      <!-- RIZAL DAY 2026 - RETAINED -->
+
+      <a
+        href="articles/rizal-day-2026.html"
+        class="featured-article-card"
+        aria-label="Read the full article: Buhay ang Diwa ni Rizal"
+      >
+
+        <img
+          class="featured-article-image"
+          src="articles/rizal-day-illustration.png"
+          alt="YICA commemorative illustration for Rizal Day 2026"
+        >
+
+        <div class="featured-article-content">
+
+          <div class="featured-label">FEATURED PUBLICATION</div>
+
+          <h3>Buhay ang Diwa ni Rizal</h3>
+
+          <div class="featured-article-meta">
+            By Mar Eiler Barquin<br>
+            VP for Academic Research and Publications<br>
+            December 30, 2026
+          </div>
+
+          <div class="featured-article-credit">
+            Illustration and Layout Artist: John Andrei Soriano<br>
+            Committee on Graphics and Multimedia
+          </div>
+
+          <span class="featured-read-more">
+            READ FULL ARTICLE →
+          </span>
+
         </div>
 
-        <span class="featured-read-more">
-          READ FULL ARTICLE →
-        </span>
+      </a>
 
-      </div>
-
-    </a>
+    </div>
 
   </section>
 
@@ -1186,7 +1237,7 @@ footer p {
   </p>
 
   <p style="margin-top:15px;">
-    © 2026 Young Intellectuals and Civic Advocates (YICA).
+    © 2027 Young Intellectuals and Civic Advocates (YICA).
     All Rights Reserved.
   </p>
 
